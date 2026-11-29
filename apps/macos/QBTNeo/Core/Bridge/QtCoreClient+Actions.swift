@@ -60,6 +60,10 @@ extension QtCoreClient {
         try bridge.callVoid("setFilePriority", ["hash": hash, "indexes": indexes, "priority": priority])
     }
 
+    func deleteFiles(hash: String, indexes: [Int64]) async throws -> UInt32 {
+        try bridge.call("deleteFiles", ["hash": hash, "indexes": indexes], as: UInt32.self)
+    }
+
     func setAutoManagement(hashes: [String], enabled: Bool) throws {
         try bridge.callVoid("setAutoManagement", ["hashes": hashes, "enabled": enabled])
     }

@@ -1173,6 +1173,60 @@ void Neo::registerTorrentsApi(Registry &registry)
         return QJsonValue();
     });
 
+    // "Do not download and delete files" (an app addition): deletes the files
+    // (to the Trash when content removal is set to it), sets them to "Do not
+    // download" and rechecks the torrent so it forgets their pieces and never
+    // uploads from data that is gone. Returns how many files were not deleted.
+    registry.add(u"deleteFiles"_s, [](const QJsonObject &args)
+    {
+        BitTorrent::Torrent *torrent = requireTorrent(argString(args, u"hash"_s));
+        if (!torrent->hasMetadata())
+            throwConflict(QCoreApplication::translate("TorrentsController", "Torrent's metadata has not yet downloaded"));
+        const int filesCount = torrent->filesCount();
+        QList<int> indexes;
+        for (const qint64 index : asConst(argIntList(args, u"indexes"_s)))
+        {
+            if ((index < 0) || (index >= filesCount))
+                throwConflict(QCoreApplication::translate("TorrentsController", "File ID is not valid"));
+            indexes.append(static_cast<int>(index));
+        }
+
+        const bool toTrash = BitTorrent::Session::instance()->torrentContentRemoveOption()
+            == BitTorrent::TorrentContentRemoveOption::MoveToTrash;
+        const Path basePath = torrent->actualStorageLocation();
+        QSet<Path> folders;
+        int failed = 0;
+        for (const int index : asConst(indexes))
+        {
+            const Path relative = torrent->actualFilePath(index);
+            for (Path parent = relative.parentPath(); !parent.isEmpty(); parent = parent.parentPath())
+                folders.insert(parent);
+            const Path filePath = basePath / relative;
+            if (!filePath.exists())
+                continue;
+            const auto result = toTrash ? Utils::Fs::moveFileToTrash(filePath) : Utils::Fs::removeFile(filePath);
+            if (!result)
+            {
+                ++failed;
+                LogMsg(u"Failed to remove torrent content. Torrent: \"%1\". Error: \"%2\""_s
+                    .arg(torrent->name(), result.error()), Log::WARNING);
+            }
+        }
+        QList<Path> sorted = folders.values();
+        std::ranges::sort(sorted, [](const Path &a, const Path &b) { return a.data().size() > b.data().size(); });
+        for (const Path &folder : asConst(sorted))
+            Utils::Fs::smartRemoveEmptyFolderTree(basePath / folder);
+
+        QList<BitTorrent::DownloadPriority> priorities = torrent->filePriorities();
+        for (const int index : asConst(indexes))
+            priorities[index] = BitTorrent::DownloadPriority::Ignored;
+        torrent->prioritizeFiles(priorities);
+        torrent->forceRecheck();
+        LogMsg(u"Removed %1 file(s) of the torrent's content. Torrent: \"%2\""_s
+            .arg(QString::number(indexes.size() - failed), torrent->name()));
+        return QJsonValue(failed);
+    });
+
     registry.add(u"setAutoManagement"_s, [](const QJsonObject &args)
     {
         const bool enabled = argBool(args, u"enabled"_s);

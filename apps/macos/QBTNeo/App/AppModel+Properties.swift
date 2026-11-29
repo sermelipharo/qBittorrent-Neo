@@ -121,8 +121,31 @@ extension AppModel {
         NSWorkspace.shared.open(url)
     }
 
-    func revealContent(_ item: TorrentItem, _ node: FileNode) {
-        NSWorkspace.shared.activateFileViewerSelecting([contentURL(item, node)])
+    func revealContent(_ item: TorrentItem, _ nodes: [FileNode]) {
+        let urls = nodes.map { contentURL(item, $0) }
+        let existing = urls.filter { FileManager.default.fileExists(atPath: $0.path(percentEncoded: false)) }
+        // Nothing on disk yet: show the save folder, like a single missing file does.
+        NSWorkspace.shared.activateFileViewerSelecting(existing.isEmpty ? Array(urls.prefix(1)) : existing)
+    }
+
+    /// "Do not download and delete files" for the selected content, after a confirmation.
+    func requestDeleteContent(_ item: TorrentItem, _ nodes: [FileNode]) {
+        let tree = properties.files
+        let indexes = nodes.flatMap { tree.files(under: $0) }.map { Int64($0.fileIndex) }
+        guard !indexes.isEmpty else { return }
+        let toTrash = corePreferences.advanced.torrentContentRemoveOption == .moveToTrash
+        confirmation = .deleteContent(hash: item.id, indexes: Array(Set(indexes)).sorted(), toTrash: toTrash)
+    }
+
+    func deleteContent(hash: String, indexes: [Int64]) {
+        performAsync { client in
+            let failed = try await client.deleteFiles(hash: hash, indexes: indexes)
+            guard failed > 0 else { return }
+            await MainActor.run {
+                self.alert = AppAlert(title: String(localized: "Delete failed"),
+                                      message: String(localized: "\(failed) file(s) could not be deleted. See the execution log for details."))
+            }
+        }
     }
 
     func requestRenameContent(_ item: TorrentItem, _ node: FileNode) {

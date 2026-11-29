@@ -9,6 +9,7 @@ enum PendingConfirmation: Identifiable {
     case removeTrackerFromAll(host: String)
     case mergeTrackers(hash: String, name: String, trackers: [TrackerTierEntry], urlSeeds: [String])
     case clearLockPassword
+    case deleteContent(hash: String, indexes: [Int64], toTrash: Bool)
 
     var id: String {
         switch self {
@@ -19,6 +20,7 @@ enum PendingConfirmation: Identifiable {
         case .removeTrackerFromAll(let host): "tracker-\(host)"
         case .mergeTrackers(let hash, _, _, _): "merge-\(hash)"
         case .clearLockPassword: "clearLockPassword"
+        case .deleteContent(let hash, let indexes, _): "delete-\(hash)-\(indexes.map(String.init).joined(separator: ","))"
         }
     }
 
@@ -31,6 +33,12 @@ enum PendingConfirmation: Identifiable {
         case .removeTrackerFromAll: String(localized: "Removal confirmation")
         case .mergeTrackers: String(localized: "Torrent is already present")
         case .clearLockPassword: String(localized: "Clear the password")
+        case .deleteContent(_, let indexes, _):
+            if indexes.count == 1 {
+                String(localized: "Delete the file?")
+            } else {
+                String(localized: "Delete \(indexes.count) files?")
+            }
         }
     }
 
@@ -50,6 +58,12 @@ enum PendingConfirmation: Identifiable {
             String(localized: "Torrent '\(name)' is already in the transfer list. Do you want to merge trackers from new source?")
         case .clearLockPassword:
             String(localized: "Are you sure you want to clear the password?")
+        case .deleteContent(_, _, let toTrash):
+            if toTrash {
+                String(localized: "They won't be downloaded and will be moved to the Trash. Pieces shared with other files are downloaded again.")
+            } else {
+                String(localized: "They won't be downloaded and will be deleted permanently. Pieces shared with other files are downloaded again.")
+            }
         }
     }
 
@@ -62,12 +76,14 @@ enum PendingConfirmation: Identifiable {
         case .removeTrackerFromAll: String(localized: "Remove")
         case .mergeTrackers: String(localized: "Merge Trackers")
         case .clearLockPassword: String(localized: "Clear")
+        case .deleteContent(_, _, let toTrash):
+            if toTrash { String(localized: "Move to Trash") } else { String(localized: "Delete") }
         }
     }
 
     var isDestructive: Bool {
         switch self {
-        case .removeAllTags, .banPeers, .removeTrackerFromAll, .clearLockPassword: true
+        case .removeAllTags, .banPeers, .removeTrackerFromAll, .clearLockPassword, .deleteContent: true
         default: false
         }
     }

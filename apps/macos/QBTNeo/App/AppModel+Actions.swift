@@ -450,6 +450,7 @@ extension AppModel {
                 if !seeds.isEmpty { try client.addWebSeeds(hash: hash, urls: seeds) }
             }
         case .clearLockPassword: clearLockPassword()
+        case .deleteContent(let hash, let indexes, _): deleteContent(hash: hash, indexes: indexes)
         }
     }
 }

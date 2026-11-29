@@ -11,7 +11,7 @@ struct ContentContextMenu: View {
         let tree = model.properties.files
         if nodes.count == 1, let node = nodes.first {
             Button("Open", systemImage: Symbol.arrowUpForwardApp) { model.openContent(item, node) }
-            Button("Open Containing Folder", systemImage: Symbol.folder) { model.revealContent(item, node) }
+            Button("Open Containing Folder", systemImage: Symbol.folder) { model.revealContent(item, [node]) }
             Button("Copy Path", systemImage: Symbol.docOnDoc) {
                 model.copyToPasteboard(model.contentURL(item, node).path(percentEncoded: false))
             }
@@ -25,7 +25,10 @@ struct ContentContextMenu: View {
                 Divider()
                 Button("By Shown File Order") { apply(tree.prioritizeByShownOrder(nodes)) }
             }
+            Divider()
+            Button("Do Not Download and Delete Files…", systemImage: Symbol.trash) { model.requestDeleteContent(item, nodes) }
         } else if nodes.count > 1 {
+            Button("Open Containing Folder", systemImage: Symbol.folder) { model.revealContent(item, nodes) }
             Button("Batch Rename…", systemImage: Symbol.pencil) { batchRename(tree) }
             Divider()
             ForEach(FilePriorityChoice.selectable) { choice in
@@ -33,6 +36,8 @@ struct ContentContextMenu: View {
             }
             Divider()
             Button("Priority by Shown File Order") { apply(tree.prioritizeByShownOrder(nodes)) }
+            Divider()
+            Button("Do Not Download and Delete Files…", systemImage: Symbol.trash) { model.requestDeleteContent(item, nodes) }
         }
     }
 

@@ -13,7 +13,7 @@ only converts data. "Verified" means exercised against a real session
 | Transfer list | syncMainData (record diffs: torrents, categories, tags, trackers, server state), resetMainData | Done, verified |
 | Properties | properties, trackers (+ DHT/PeX/LSD rows, endpoints), webSeeds, files (+ availability), pieceStates, pieceAvailability, peers (+ host names, countries), exportTorrent | Done, verified (General, Trackers, Peers, HTTP Sources, Content, Speed tabs) |
 | Adding | addTorrent (magnet / hash / http(s) URL / file / bytes, all options, extra trackers and web seeds, cookie), fetchMetadata (+ cancel), saveFetchedMetadata, duplicate handling (merge trackers) | Done, verified (Sintel magnet through the add dialog) |
-| Torrent actions | start, stop, force start, remove (+ content: delete or trash per setting), recheck, reannounce, set location / save path / download path, rename torrent / file / folder, batch file rename (renameFiles, Manage Torrent Content), file priority, auto TMM, per-torrent limits, share limits (with the 5.3 match any / all mode), super seeding, sequential, first/last piece, DHT/PeX/LSD per torrent, queue up/down/top/bottom | Done (stop / remove-with-files verified) |
+| Torrent actions | start, stop, force start, remove (+ content: delete or trash per setting), recheck, reannounce, set location / save path / download path, rename torrent / file / folder, batch file rename (renameFiles, Manage Torrent Content), file priority, delete files (deleteFiles: Do Not Download and Delete Files, an app addition), auto TMM, per-torrent limits, share limits (with the 5.3 match any / all mode), super seeding, sequential, first/last piece, DHT/PeX/LSD per torrent, queue up/down/top/bottom | Done (stop / remove-with-files verified) |
 | Trackers, peers, web seeds | add / edit / remove / replace trackers, add peers, ban peers, add / edit / remove web seeds | Done |
 | Categories, tags | list, create, edit (save/download paths, share limits and mode), remove, set; tags list/create/delete/add/remove | Done |
 | Global transfer | server state, alternative limits, global limits, speed history | Done, verified |
@@ -66,6 +66,10 @@ confirmation, UI lock, GUI-only preferences (UserDefaults).
 * `diskIoType`: qBittorrent's "Default" has no case in the app and is shown
   as memory-mapped (unchanged unless the user picks another value).
 * `useSubcategories` is always true (qBittorrent 5.2 removed the option).
+* `deleteFiles` (Do Not Download and Delete Files, not in qBittorrent) deletes
+  the files (Trash or permanent per the content removal setting), sets them
+  to Do not download and force-rechecks the torrent so it forgets their
+  pieces; libtorrent has no call to drop single pieces.
 * `webuiStatus().temporaryPassword` is always empty (GUI-mode WebUI).
 * `clearLog` hides earlier messages (qBittorrent's logger has no clear).
 * Duplicate torrents added from an http(s) URL report a `Conflict` error

@@ -347264,6 +347264,86 @@
           }
         }
       }
+    },
+    "Do Not Download and Delete Files…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не загружать и удалить файлы…"
+          }
+        }
+      }
+    },
+    "Delete the file?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить файл?"
+          }
+        }
+      }
+    },
+    "Delete %lld files?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить файлы (%lld)?"
+          }
+        }
+      }
+    },
+    "They won't be downloaded and will be moved to the Trash. Pieces shared with other files are downloaded again.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Они не будут загружаться и будут перемещены в Корзину. Части, общие с другими файлами, загрузятся заново."
+          }
+        }
+      }
+    },
+    "They won't be downloaded and will be deleted permanently. Pieces shared with other files are downloaded again.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Они не будут загружаться и будут удалены безвозвратно. Части, общие с другими файлами, загрузятся заново."
+          }
+        }
+      }
+    },
+    "Move to Trash": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переместить в Корзину"
+          }
+        }
+      }
+    },
+    "Delete failed": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось удалить"
+          }
+        }
+      }
+    },
+    "%u file(s) could not be deleted. See the execution log for details.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось удалить файлы (%u). Подробности в журнале."
+          }
+        }
+      }
     }
   },
   "version": "1.0"

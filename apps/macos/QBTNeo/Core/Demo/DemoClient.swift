@@ -201,6 +201,19 @@ final class DemoClient: CoreClient {
         try mutate { try $0.renameFiles(hash, renames) }
     }
 
+    func deleteFiles(hash: String, indexes: [Int64]) async throws -> UInt32 {
+        try setFilePriority(hash: hash, indexes: indexes, priority: .ignored)
+        let deleted = Set(indexes)
+        mutate { state in
+            state.update([hash]) { torrent in
+                for index in torrent.files.indices where deleted.contains(torrent.files[index].index) {
+                    torrent.files[index].progress = 0
+                }
+            }
+        }
+        return 0
+    }
+
     func setFilePriority(hash: String, indexes: [Int64], priority: FilePriority) throws {
         let wanted = Set(indexes)
         mutate { state in
