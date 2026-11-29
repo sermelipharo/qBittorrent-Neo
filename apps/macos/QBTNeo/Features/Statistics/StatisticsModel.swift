@@ -36,7 +36,7 @@ final class StatisticsModel {
     var writeCacheOverload: String { Self.percent(state.writeCacheOverload) }
     var readCacheOverload: String { Self.percent(state.readCacheOverload) }
     var queuedIOJobs: String { state.queuedIoJobs.formatted() }
-    var averageTimeInQueue: String { String(localized: "\(state.averageTimeQueue.formatted()) ms") }
+    var averageTimeInQueue: String { String(localized: "\(state.averageTimeQueue.formatted()) μs") }
     var totalQueuedSize: String { UnitFormatter.size(state.totalQueuedSize) }
     var queuedTrackerAnnounces: String { state.queuedTrackerAnnounces.formatted() }
 
