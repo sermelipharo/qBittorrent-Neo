@@ -72664,6 +72664,16 @@
         }
       }
     },
+    "Copy Error Message": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Копировать сообщение об ошибке"
+          }
+        }
+      }
+    },
     "Copy IP:port": {
       "localizations": {
         "ar": {

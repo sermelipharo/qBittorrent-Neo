@@ -16,6 +16,15 @@ extension AppModel {
 
     func selectedTrackerURLs() -> [String] { trackerURLs(rowIDs: properties.trackerSelection) }
 
+    /// Tracker messages of the selected rows, each once, for "Copy Error Message".
+    func trackerMessages(rowIDs: Set<String>) -> [String] {
+        var seen = Set<String>()
+        return properties.trackerRows
+            .filter { rowIDs.contains($0.id) && !$0.message.isEmpty }
+            .map(\.message)
+            .filter { seen.insert($0).inserted }
+    }
+
     func requestEditTracker(hash: String, rowIDs: Set<String>) {
         guard let url = trackerURLs(rowIDs: rowIDs).last else { return }
         sheet = .textPrompt(TextPromptRequest(
