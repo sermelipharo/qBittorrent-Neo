@@ -1,60 +1,76 @@
-import SwiftUI
+import AppKit
 
-/// One transfer-list cell. Each cell reads only the item properties its
-/// column needs, so a speed change redraws just the speed cells.
-struct TransferCell: View {
-    let item: TorrentItem
-    let column: TransferColumn
-    // Passed in rather than read from the environment: table cells can be
-    // built outside the window's environment (accessibility hit tests).
+/// Content of the transfer-list cells: the state icon before the name, the
+/// progress bar, category and tag labels with their icons and colors, and
+/// text with the "Hide zero values" and "Color by state" rules, and the
+/// name's title in semibold (`TorrentNamesModel`).
+@MainActor
+struct TransferCell {
     let gui: GUIPreferences
-    /// Category and tag icons/colors (passed in for the same reason as `gui`).
     let labels: LabelAppearanceStore
-    @Environment(\.backgroundProminence) private var prominence
+    let names: TorrentNamesModel
 
-    var body: some View {
-        switch column {
-        case .name:
-            Label {
-                Text(item.name)
-                    .foregroundStyle(textStyle(.name))
-            } icon: {
-                Image(systemName: item.state.systemImage)
-                    .foregroundStyle(prominence == .increased ? AnyShapeStyle(.primary) : AnyShapeStyle(item.state.color))
-                    .accessibilityLabel(Text(item.state.statusText))
-            }
-            .lineLimit(1)
-            .help(item.name)
-        case .progress:
-            ProgressBarView(
+    private static let textID = NSUserInterfaceItemIdentifier("transfer.text")
+    private static let progressID = NSUserInterfaceItemIdentifier("transfer.progress")
+
+    /// A reused or new cell for `column`, configured for `item`.
+    func view(for column: TransferColumn, item: TorrentItem, in table: NSTableView) -> NSView {
+        if column == .progress {
+            let cell = TableProgressCell.make(in: table, identifier: Self.progressID)
+            configure(cell, column: column, item: item)
+            return cell
+        }
+        let cell = TableTextCell.make(in: table, identifier: Self.textID)
+        configure(cell, column: column, item: item)
+        return cell
+    }
+
+    /// Updates an existing cell; unchanged content is not redrawn.
+    func configure(_ view: NSView, column: TransferColumn, item: TorrentItem) {
+        if let progress = view as? TableProgressCell {
+            progress.configure(TableProgressCell.Content(
                 progress: item.progress,
-                tint: gui.stateColorScope.colorsProgressBar ? item.state.color : .accentColor,
+                tint: gui.stateColorScope.colorsProgressBar ? item.state.nsColor : nil,
                 isDimmed: item.state.dimsProgressBar
-            )
-        case .category where !item.category.isEmpty:
-            TransferLabelsCell(names: [item.category], kind: .category, labels: labels, textStyle: textStyle(column))
-        case .tags where !item.tags.isEmpty:
-            TransferLabelsCell(names: item.tags, kind: .tag, labels: labels, textStyle: textStyle(column))
-        default:
-            let hideZero = gui.hidesZeroValues(isStoppedDownloading: item.state == .stoppedDownloading)
-            let text = TransferCellText.text(column, item, hideZero: hideZero)
-            let label = Text(text)
-                .foregroundStyle(textStyle(column))
-                .monospacedDigit()
-                .lineLimit(1)
-                .truncationMode(column == .savePath || column == .incompletePath ? .middle : .tail)
-            // Each modifier costs memory in every cell's hosting view: only the columns whose text is
-            // long enough to be cut get a tooltip.
-            if TransferCellText.hasTooltip(column) {
-                label.help(text)
-            } else {
-                label
-            }
+            ))
+        } else if let text = view as? TableTextCell {
+            text.configure(content(column, item))
         }
     }
 
-    private func textStyle(_ column: TransferColumn) -> AnyShapeStyle {
-        guard gui.stateColorScope.colorsText(of: column), prominence != .increased else { return AnyShapeStyle(.primary) }
-        return AnyShapeStyle(item.state.color)
+    func content(_ column: TransferColumn, _ item: TorrentItem) -> TableCellContent {
+        let color = gui.stateColorScope.colorsText(of: column) ? item.state.nsColor : nil
+        switch column {
+        case .name:
+            let icon = TableCellContent.Icon(symbol: item.state.systemImage, color: item.state.nsColor,
+                                             accessibilityDescription: item.state.statusText)
+            var content = TableCellContent(item.name, color: color, icon: icon, toolTip: item.name)
+            // The title semibold, the technical part regular (a cached parse: a lookup per refresh).
+            if names.emphasizesListTitles, let parsed = names.parsed(item.name) {
+                content.emphasizedRange = parsed.titleRange
+            }
+            return content
+        case .category where !item.category.isEmpty:
+            let appearance = labels.category(item.category)
+            let label = TableCellContent.Label(name: item.category, symbol: appearance.resolvedSymbol(.category),
+                                               color: appearance.resolvedNSColor(.category))
+            return TableCellContent(item.category, color: color, labels: [label], toolTip: item.category)
+        case .tags where !item.tags.isEmpty:
+            let tags = item.tags.map { name in
+                let appearance = labels.tag(name)
+                return TableCellContent.Label(name: name, symbol: appearance.resolvedSymbol(.tag), color: appearance.resolvedNSColor(.tag))
+            }
+            return TableCellContent(item.tags.joined(separator: ", "), color: color, labels: tags,
+                                    toolTip: item.tags.joined(separator: ", "))
+        default:
+            let hideZero = gui.hidesZeroValues(isStoppedDownloading: item.state == .stoppedDownloading)
+            let text = TransferCellText.text(column, item, hideZero: hideZero)
+            let middle = column == .savePath || column == .incompletePath
+            return TableCellContent(
+                text, color: color, monospacedDigits: true, alignment: column.isNumeric ? .right : .natural,
+                lineBreakMode: middle ? .byTruncatingMiddle : .byTruncatingTail,
+                toolTip: TransferCellText.hasTooltip(column) && !text.isEmpty ? text : nil
+            )
+        }
     }
 }

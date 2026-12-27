@@ -38,6 +38,13 @@ enum LabelColor: Hashable, Sendable {
         }
     }
 
+    var nsColor: NSColor {
+        switch self {
+        case .system(let tint): tint.nsColor
+        case let .custom(red, green, blue): NSColor(srgbRed: Double(red) / 255, green: Double(green) / 255, blue: Double(blue) / 255, alpha: 1)
+        }
+    }
+
     var title: String {
         switch self {
         case .system(let tint): tint.title

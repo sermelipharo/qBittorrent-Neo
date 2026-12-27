@@ -1,4 +1,4 @@
-import SwiftUI
+import Foundation
 
 /// Aggregates over the selected torrents that decide which context-menu
 /// entries appear and their checked / mixed states (features.md §1.8).
@@ -32,55 +32,5 @@ struct TorrentSelection {
     var commonCategory: String? {
         guard let first = items.first?.category else { return nil }
         return items.allSatisfy { $0.category == first } ? first : nil
-    }
-
-    // MARK: Tri-state toggles (one binding per torrent; mixed when they differ)
-
-    var sequentialSources: [Binding<Bool>] {
-        items.filter { !$0.isFinished }.map { item in
-            Binding(get: { item.sequentialDownload }, set: { model.setSequential([item.id], $0) })
-        }
-    }
-
-    var firstLastSources: [Binding<Bool>] {
-        items.filter { !$0.isFinished }.map { item in
-            Binding(get: { item.firstLastPiecePriority }, set: { model.setFirstLastPiece([item.id], $0) })
-        }
-    }
-
-    var superSeedingSources: [Binding<Bool>] {
-        items.filter(\.hasMetadata).map { item in
-            Binding(get: { item.superSeeding }, set: { model.setSuperSeeding([item.id], $0) })
-        }
-    }
-
-    /// Automatic Torrent Management: enabling asks for confirmation once for
-    /// the whole selection.
-    var autoTMMBinding: Binding<Bool> {
-        let ids = ids
-        return Binding(
-            get: { items.allSatisfy(\.autoTMM) },
-            set: { model.setAutoTMM(ids, enabled: $0) }
-        )
-    }
-
-    func tagSources(_ tag: String) -> [Binding<Bool>] {
-        items.map { item in
-            Binding(
-                get: { item.tags.contains(tag) },
-                set: { enabled in
-                    if enabled {
-                        model.perform { try $0.addTags(hashes: [item.id], tags: [tag]) }
-                    } else {
-                        model.perform { try $0.removeTags(hashes: [item.id], tags: [tag]) }
-                    }
-                }
-            )
-        }
-    }
-
-    var categoryBinding: Binding<String?> {
-        let ids = ids
-        return Binding(get: { commonCategory }, set: { model.setCategory(ids, $0 ?? "") })
     }
 }

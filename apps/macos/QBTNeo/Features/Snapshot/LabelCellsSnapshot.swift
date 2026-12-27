@@ -14,8 +14,8 @@ struct LabelCellsSnapshot: View {
             }
             ForEach(Array(items), id: \.id) { item in
                 GridRow {
-                    TransferCell(item: item, column: .category, gui: model.gui, labels: model.labels)
-                    TransferCell(item: item, column: .tags, gui: model.gui, labels: model.labels)
+                    TransferCellPreview(item: item, column: .category, model: model).frame(width: 240)
+                    TransferCellPreview(item: item, column: .tags, model: model).frame(width: 240)
                 }
             }
         }

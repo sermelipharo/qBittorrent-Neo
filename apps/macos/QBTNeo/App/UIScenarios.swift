@@ -23,6 +23,7 @@ enum UIScenarios {
             case "bunny": try await bunny(driver)
             case "ubuntu": try await ubuntu(driver)
             case "remove-probe": try await removeProbe(driver)
+            case "tables": try await tables(driver)
             case "palette": try await palette(driver)
             default: throw UIDriver.Failure(description: "unknown scenario \(name)")
             }
@@ -70,12 +71,8 @@ enum UIScenarios {
     }
 
     static func transferTable(_ d: UIDriver) throws -> NSTableView {
-        let window = try mainWindow(d)
-        let tables = d.views(in: window, classNameContains: "OutlineTableView").compactMap { $0 as? NSTableView }
-        // The transfer table is the one with the "Name" and "Progress" columns (the Trackers table has neither).
-        let titles: (NSTableView) -> [String] = { $0.tableColumns.map(\.title) }
-        guard let table = tables.first(where: { titles($0).contains("Progress") && titles($0).contains("Name") }) else {
-            for t in tables { d.log("table columns: \(titles(t))") }
+        let tables = d.views(in: try mainWindow(d), classNameContains: "TableView").compactMap { $0 as? NSTableView }
+        guard let table = tables.first(where: { $0.identifier?.rawValue == "TransferList" }) else {
             throw UIDriver.Failure(description: "transfer table not found")
         }
         return table

@@ -142,12 +142,6 @@ extension AppModel {
         return handled
     }
 
-    /// Torrents dragged from the list: the whole selection when the dragged
-    /// row is selected, otherwise just that row.
-    func dragIDs(startingAt id: String) -> [String] {
-        list.selection.contains(id) ? list.selectedIDs : [id]
-    }
-
     /// `isTorrentLink`: magnet links, `.torrent` paths and http(s) URLs.
     static func isTorrentLink(_ line: String) -> Bool {
         let lower = line.lowercased()

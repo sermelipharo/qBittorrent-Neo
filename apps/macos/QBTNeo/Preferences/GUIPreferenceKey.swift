@@ -77,6 +77,9 @@ enum GUIPreferenceKey: String, CaseIterable {
     case lastOpenDirectory = "MainWindow/LastDir"
     case transferListSortOrder = "TransferList/SortOrder"
 
+    /// Column order, widths and visibility of the transfer list (`TableColumnLayout` JSON).
+    case transferListColumns = "TransferList/Columns"
+
     // Torrent names (not in qBittorrent)
     case parseTorrentNames = "GUI/TorrentNames/Enabled"
     case torrentNamesSemiboldTitles = "GUI/TorrentNames/SemiboldTitles"

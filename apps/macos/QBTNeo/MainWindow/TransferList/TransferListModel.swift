@@ -39,6 +39,14 @@ final class TransferListModel {
     private(set) var visibleItems: [TorrentItem] = []
     private(set) var counts = SidebarCounts()
 
+    /// Bumped by every sync that changed torrents; `changedIDs` lists the
+    /// torrents of the latest one. The transfer table redraws just those rows.
+    private(set) var rowsRevision = 0
+    @ObservationIgnored private(set) var changedIDs: Set<String> = []
+
+    /// Set while the main window's views are released (`TransferTableController`).
+    @ObservationIgnored var savedScrollPosition: TransferScrollPosition?
+
     /// The title sort key of a name (`TorrentNamesModel.titleSortKey`).
     @ObservationIgnored var titleSortKey: (@MainActor (String) -> String?)?
 
@@ -151,6 +159,13 @@ final class TransferListModel {
         guard !changes.isEmpty else { return }
         recount()
         refilter()
+    }
+
+    /// Called after each sync with the torrents whose fields changed.
+    func rowsDidChange(_ ids: [String]) {
+        guard !ids.isEmpty else { return }
+        changedIDs = Set(ids)
+        rowsRevision &+= 1
     }
 
     /// Called when tracker membership changed (affects host filters and counts).

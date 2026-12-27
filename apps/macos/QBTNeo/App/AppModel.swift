@@ -200,6 +200,7 @@ final class AppModel {
         // Removed elsewhere too (WebUI): their icons and colors go with them.
         if !update.categoriesRemoved.isEmpty { labels.removeCategories(update.categoriesRemoved) }
         if !update.tagsRemoved.isEmpty { labels.removeTags(update.tagsRemoved) }
+        list.rowsDidChange(changes.changedIDs)
         let trackersChanged = update.fullUpdate || !update.trackers.isEmpty || !update.trackersRemoved.isEmpty
         if trackersChanged {
             trackers.apply(changed: update.trackers, removed: update.trackersRemoved, fullUpdate: update.fullUpdate)

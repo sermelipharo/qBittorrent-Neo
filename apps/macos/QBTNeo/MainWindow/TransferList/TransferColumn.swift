@@ -1,4 +1,4 @@
-import SwiftUI
+import AppKit
 
 /// Every transfer-list column (`TransferListModel::Column`, features.md §1.6.1).
 /// The raw value is the stable customization ID persisted with the table state.
@@ -119,5 +119,12 @@ enum TransferColumn: String, CaseIterable, Codable, Sendable {
         case .addedOn, .completedOn, .lastSeenComplete, .createdOn: 130
         default: 84
         }
+    }
+
+    /// The AppKit column of this value.
+    var spec: TableColumnSpec {
+        TableColumnSpec(rawValue, title,
+                        minWidth: self == .queuePosition ? 24 : 40, idealWidth: idealWidth,
+                        alignment: isNumeric ? .right : .natural, isVisibleByDefault: isVisibleByDefault, isHideable: self != .name)
     }
 }

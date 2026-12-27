@@ -1,3 +1,4 @@
+import AppKit
 import SwiftUI
 
 /// The system colors offered as swatches for categories and tags. They are
@@ -23,6 +24,25 @@ enum LabelTint: String, CaseIterable, Identifiable, Sendable {
         case .pink: .pink
         case .brown: .brown
         case .gray: .gray
+        }
+    }
+
+    /// The same system color for AppKit views.
+    var nsColor: NSColor {
+        switch self {
+        case .red: .systemRed
+        case .orange: .systemOrange
+        case .yellow: .systemYellow
+        case .green: .systemGreen
+        case .mint: .systemMint
+        case .teal: .systemTeal
+        case .cyan: .systemCyan
+        case .blue: .systemBlue
+        case .indigo: .systemIndigo
+        case .purple: .systemPurple
+        case .pink: .systemPink
+        case .brown: .systemBrown
+        case .gray: .systemGray
         }
     }
 

@@ -1,3 +1,4 @@
+import AppKit
 import SwiftUI
 
 /// The icon and color of a category or tag, chosen in its editor. GUI-only:
@@ -22,6 +23,13 @@ struct LabelAppearance: Hashable, Sendable {
             case .tag: .orange
             }
         }
+
+        var defaultNSColor: NSColor {
+            switch self {
+            case .category: .controlAccentColor
+            case .tag: .systemOrange
+            }
+        }
     }
 
     var symbol: String?
@@ -32,6 +40,8 @@ struct LabelAppearance: Hashable, Sendable {
     func resolvedSymbol(_ kind: Kind) -> String { symbol ?? kind.defaultSymbol }
 
     func resolvedColor(_ kind: Kind) -> Color { color?.color ?? kind.defaultColor }
+
+    func resolvedNSColor(_ kind: Kind) -> NSColor { color?.nsColor ?? kind.defaultNSColor }
 
     // MARK: Storage (property-list dictionary)
 
