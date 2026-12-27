@@ -18,6 +18,11 @@ progress bars, a toolbar for the common actions, a filter field, and a status ba
 with your speeds, DHT nodes and connection status. Drag torrent files or magnet links
 onto the window to add them.
 
+**Cards and readable names.** Release names are split into a clean title and
+color-coded tags (resolution, source, codec, season, group). See the torrents as a list
+or as cards (**⌘1** / **⌘2**); episodes of a season that were released one by one share a
+card. The rules that split the names can be edited, imported and exported in Settings.
+
 **Filters sidebar.** Narrow the list by status (downloading, seeding, stalled,
 errored…), category and subcategory, tag or tracker, with live counts.
 
