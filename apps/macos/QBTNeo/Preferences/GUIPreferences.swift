@@ -30,6 +30,19 @@ final class GUIPreferences {
     var torrentContentDragEnabled: Bool { didSet { set(torrentContentDragEnabled, .torrentContentDragEnabled) } }
     var useRegexFilter: Bool { didSet { set(useRegexFilter, .useRegexFilter) } }
 
+    // MARK: Torrent names
+
+    /// "Parse technical info from names": titles and tags in the list and the cards.
+    var parseTorrentNames: Bool { didSet { set(parseTorrentNames, .parseTorrentNames) } }
+    /// The list shows the title semibold and the technical part in regular weight.
+    var torrentNamesSemiboldTitles: Bool { didSet { set(torrentNamesSemiboldTitles, .torrentNamesSemiboldTitles) } }
+    /// Sorting by name compares the parsed titles, without a leading "The".
+    var sortNamesByTitle: Bool { didSet { set(sortNamesByTitle, .sortNamesByTitle) } }
+    /// Cards show technical info as tags under the title.
+    var torrentNamesCardTags: Bool { didSet { set(torrentNamesCardTags, .torrentNamesCardTags) } }
+    /// The year is a tag (otherwise it stays in the title).
+    var torrentNamesYearAsTag: Bool { didSet { set(torrentNamesYearAsTag, .torrentNamesYearAsTag) } }
+
     // MARK: Desktop
 
     var startupWindowState: StartupWindowState { didSet { set(startupWindowState.rawValue, .startupWindowState) } }
@@ -138,6 +151,11 @@ final class GUIPreferences {
         separateTrackerStatusFilter = read.bool(.separateTrackerStatusFilter, false)
         torrentContentDragEnabled = read.bool(.torrentContentDragEnabled, false)
         useRegexFilter = read.bool(.useRegexFilter, false)
+        parseTorrentNames = read.bool(.parseTorrentNames, true)
+        torrentNamesSemiboldTitles = read.bool(.torrentNamesSemiboldTitles, true)
+        sortNamesByTitle = read.bool(.sortNamesByTitle, false)
+        torrentNamesCardTags = read.bool(.torrentNamesCardTags, true)
+        torrentNamesYearAsTag = read.bool(.torrentNamesYearAsTag, true)
 
         startupWindowState = StartupWindowState(rawValue: read.int(.startupWindowState, 0)) ?? .normal
         confirmOnExit = read.bool(.confirmOnExit, true)

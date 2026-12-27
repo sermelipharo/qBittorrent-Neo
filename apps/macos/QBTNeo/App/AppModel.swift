@@ -19,6 +19,8 @@ final class AppModel {
     let tags = TagStore()
     /// Icons and colors of categories and tags (GUI-only).
     let labels: LabelAppearanceStore
+    /// Titles and technical tags parsed from torrent names (GUI-only).
+    let names: TorrentNamesModel
     let trackers = TrackerStore()
     let status = SessionStatus()
     let log = LogStore()
@@ -78,11 +80,14 @@ final class AppModel {
         self.gui = gui
         labels = LabelAppearanceStore(defaults: gui.defaults)
         list = TransferListModel(store: transfers, trackers: trackers, gui: gui)
+        names = TorrentNamesModel(gui: gui)
         properties = PropertiesModel(patternFormat: gui.contentFilterPatternFormat)
         palette = CommandPaletteModel(persistent: !launch.isSnapshot)
         updater = AppUpdater(launch: launch, gui: gui)
         lock.clientProvider = { [weak self] in self?.client as? any AppInfoClient }
         favicons.clientProvider = { [weak self] in self?.client as? any AppInfoClient }
+        list.titleSortKey = { [names] in names.titleSortKey($0) }
+        names.onChange = { [list] in list.titlesChanged() }
         palette.app = self
     }
 

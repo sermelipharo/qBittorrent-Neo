@@ -175,3 +175,17 @@ targets:
         Release:
           # Secure timestamp on the app's signature (notarization).
           OTHER_CODE_SIGN_FLAGS: "--timestamp"
+  QBTNeoUnitTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: QBTNeoUnitTests
+      # Pure logic shared with the app (no app host needed).
+      - path: QBTNeo/Features/TorrentNames/Parsing
+      - path: QBTNeo/Shared/Design/Symbol.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: mk.lex.qbittorrentneo.unit-tests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"

@@ -77,6 +77,15 @@ enum GUIPreferenceKey: String, CaseIterable {
     case lastOpenDirectory = "MainWindow/LastDir"
     case transferListSortOrder = "TransferList/SortOrder"
 
+    // Torrent names (not in qBittorrent)
+    case parseTorrentNames = "GUI/TorrentNames/Enabled"
+    case torrentNamesSemiboldTitles = "GUI/TorrentNames/SemiboldTitles"
+    case sortNamesByTitle = "GUI/TransferList/SortNamesByTitle"
+    case torrentNamesCardTags = "GUI/TorrentNames/CardTags"
+    case torrentNamesYearAsTag = "GUI/TorrentNames/YearAsTag"
+    /// The edited rules (`NameRule` JSON); absent while the built-in rules are used.
+    case torrentNameRules = "GUI/TorrentNames/Rules"
+
     // Properties panel
     case propertiesVisible = "TorrentProperties/Visible"
     case propertiesCurrentTab = "TorrentProperties/CurrentTab"

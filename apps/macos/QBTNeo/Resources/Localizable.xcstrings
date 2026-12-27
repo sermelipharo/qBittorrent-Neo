@@ -342347,6 +342347,3948 @@
         }
       }
     },
+    "names.category.audio": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Звук"
+          }
+        }
+      }
+    },
+    "names.category.audioLanguage": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language & Dub"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Язык и озвучка"
+          }
+        }
+      }
+    },
+    "names.category.edition": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edition"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Издание"
+          }
+        }
+      }
+    },
+    "names.category.format": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Формат"
+          }
+        }
+      }
+    },
+    "names.category.hdr": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HDR & Dolby Vision"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HDR и Dolby Vision"
+          }
+        }
+      }
+    },
+    "names.category.hidden": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hidden (no tag)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скрыто (без метки)"
+          }
+        }
+      }
+    },
+    "names.category.other": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Другое"
+          }
+        }
+      }
+    },
+    "names.category.platform": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Platform"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Платформа"
+          }
+        }
+      }
+    },
+    "names.category.region": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Region"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Регион"
+          }
+        }
+      }
+    },
+    "names.category.releaseGroup": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Release Group"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Релиз-группа"
+          }
+        }
+      }
+    },
+    "names.category.resolution": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resolution"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешение"
+          }
+        }
+      }
+    },
+    "names.category.seasonEpisode": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Season & Episode"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сезон и серия"
+          }
+        }
+      }
+    },
+    "names.category.source": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Источник"
+          }
+        }
+      }
+    },
+    "names.category.subtitles": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subtitles"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Субтитры"
+          }
+        }
+      }
+    },
+    "names.category.version": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версия"
+          }
+        }
+      }
+    },
+    "names.category.videoCodec": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video Codec"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видеокодек"
+          }
+        }
+      }
+    },
+    "names.category.volume": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volume & Part"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Том и часть"
+          }
+        }
+      }
+    },
+    "names.category.year": {
+      "comment": "Torrent name tag category",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Year"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Год"
+          }
+        }
+      }
+    },
+    "names.issue.empty": {
+      "comment": "Name rule validation",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a regular expression."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите регулярное выражение."
+          }
+        }
+      }
+    },
+    "names.issue.invalid": {
+      "comment": "Name rule validation",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This isn't a valid regular expression."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Это не регулярное выражение."
+          }
+        }
+      }
+    },
+    "names.issue.missingGroup": {
+      "comment": "Name rule validation",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The tag text uses $%lld, but the pattern has no group %lld."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Текст метки использует $%1$lld, но в шаблоне нет группы %2$lld."
+          }
+        }
+      }
+    },
+    "names.issue.patternTooLong": {
+      "comment": "Name rule validation",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The pattern is longer than %lld characters."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Шаблон длиннее %lld символов."
+          }
+        }
+      }
+    },
+    "names.issue.templateTooLong": {
+      "comment": "Name rule validation",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The tag text is longer than %lld characters."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Текст метки длиннее %lld символов."
+          }
+        }
+      }
+    },
+    "names.issue.tooSlow": {
+      "comment": "Name rule validation",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This pattern is too slow on long names. Simplify nested repetitions such as (a+)+."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Шаблон слишком медленный на длинных названиях. Упростите вложенные повторы вроде (a+)+."
+          }
+        }
+      }
+    },
+    "names.kind.adult": {
+      "comment": "Kind of torrent content: adults only",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adult"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для взрослых"
+          }
+        }
+      }
+    },
+    "names.kind.audiobook": {
+      "comment": "Kind of torrent content",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audiobook"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аудиокнига"
+          }
+        }
+      }
+    },
+    "names.kind.book": {
+      "comment": "Kind of torrent content",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Book"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Книга"
+          }
+        }
+      }
+    },
+    "names.kind.comic": {
+      "comment": "Kind of torrent content: comics or manga",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comic"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Комикс"
+          }
+        }
+      }
+    },
+    "names.kind.game": {
+      "comment": "Kind of torrent content",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Game"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Игра"
+          }
+        }
+      }
+    },
+    "names.kind.music": {
+      "comment": "Kind of torrent content",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Music"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Музыка"
+          }
+        }
+      }
+    },
+    "names.kind.other": {
+      "comment": "Kind of torrent content: unknown",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Другое"
+          }
+        }
+      }
+    },
+    "names.kind.rom": {
+      "comment": "Kind of torrent content: game ROMs or disc images for emulators",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ROM Collection"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Набор ROM"
+          }
+        }
+      }
+    },
+    "names.kind.software": {
+      "comment": "Kind of torrent content",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Software"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Программы"
+          }
+        }
+      }
+    },
+    "names.kind.video": {
+      "comment": "Kind of torrent content",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видео"
+          }
+        }
+      }
+    },
+    "names.rule.aac": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AAC"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AAC"
+          }
+        }
+      }
+    },
+    "names.rule.adultMarker": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adult marker (XXX)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пометка «для взрослых» (XXX)"
+          }
+        }
+      }
+    },
+    "names.rule.amazon": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amazon"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amazon"
+          }
+        }
+      }
+    },
+    "names.rule.appleTV": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV / iTunes"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV / iTunes"
+          }
+        }
+      }
+    },
+    "names.rule.arm64": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ARM64"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ARM64"
+          }
+        }
+      }
+    },
+    "names.rule.atmos": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolby Atmos"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolby Atmos"
+          }
+        }
+      }
+    },
+    "names.rule.audiobookWord": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The word \"audiobook\""
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Слово «аудиокнига»"
+          }
+        }
+      }
+    },
+    "names.rule.av1": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AV1"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AV1"
+          }
+        }
+      }
+    },
+    "names.rule.avc": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "H.264 / AVC"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "H.264 / AVC"
+          }
+        }
+      }
+    },
+    "names.rule.avo": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Author's voice-over"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Авторский перевод"
+          }
+        }
+      }
+    },
+    "names.rule.bdRip": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BDRip"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BDRip"
+          }
+        }
+      }
+    },
+    "names.rule.bitDepth": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio bit depth (24-bit)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрядность звука (24-bit)"
+          }
+        }
+      }
+    },
+    "names.rule.bitrate": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitrate (320 kbps)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Битрейт (320 kbps)"
+          }
+        }
+      }
+    },
+    "names.rule.bitrateBracket": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitrate in brackets ([320])"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Битрейт в скобках ([320])"
+          }
+        }
+      }
+    },
+    "names.rule.bluRay": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blu-ray"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blu-ray"
+          }
+        }
+      }
+    },
+    "names.rule.bookFormat": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Book formats"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Форматы книг"
+          }
+        }
+      }
+    },
+    "names.rule.build": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Build number (Build 1234)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Номер сборки (Build 1234)"
+          }
+        }
+      }
+    },
+    "names.rule.cam": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera recording"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запись с камеры"
+          }
+        }
+      }
+    },
+    "names.rule.catalog": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catalog number ([ABC-1234])"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Каталожный номер ([ABC-1234])"
+          }
+        }
+      }
+    },
+    "names.rule.cbr": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CBR comic archive"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Архив комикса CBR"
+          }
+        }
+      }
+    },
+    "names.rule.cbz": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CBZ comic archive"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Архив комикса CBZ"
+          }
+        }
+      }
+    },
+    "names.rule.cd": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CD rip"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рип с CD"
+          }
+        }
+      }
+    },
+    "names.rule.channels": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio channels (5.1)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Каналы звука (5.1)"
+          }
+        }
+      }
+    },
+    "names.rule.chapter": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapter (c001, Ch. 12, Глава 3)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Глава (c001, Ch. 12, Глава 3)"
+          }
+        }
+      }
+    },
+    "names.rule.chapterRange": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapter range (c001-c050)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Диапазон глав (c001-c050)"
+          }
+        }
+      }
+    },
+    "names.rule.checksum": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CRC32 checksum"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Контрольная сумма CRC32"
+          }
+        }
+      }
+    },
+    "names.rule.collection": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collection"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сборник"
+          }
+        }
+      }
+    },
+    "names.rule.comicScanner": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comic scanner tag (… (Zone-Empire))"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Метка сканера комиксов (… (Zone-Empire))"
+          }
+        }
+      }
+    },
+    "names.rule.complete": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Complete series"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Полный сериал"
+          }
+        }
+      }
+    },
+    "names.rule.container": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video container (MP4, MKV)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видеоконтейнер (MP4, MKV)"
+          }
+        }
+      }
+    },
+    "names.rule.courseSite": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Course platform prefix (Udemy - …)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Платформа курсов в начале (Udemy - …)"
+          }
+        }
+      }
+    },
+    "names.rule.criterion": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Criterion"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Criterion"
+          }
+        }
+      }
+    },
+    "names.rule.crossEpisode": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Season and episode (1x02)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сезон и серия (1x02)"
+          }
+        }
+      }
+    },
+    "names.rule.date": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дата"
+          }
+        }
+      }
+    },
+    "names.rule.dd": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolby Digital"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolby Digital"
+          }
+        }
+      }
+    },
+    "names.rule.ddPlus": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolby Digital Plus"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolby Digital Plus"
+          }
+        }
+      }
+    },
+    "names.rule.digital": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digital release (comics)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Цифровое издание (комиксы)"
+          }
+        }
+      }
+    },
+    "names.rule.directorsCut": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Director's Cut"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Режиссёрская версия"
+          }
+        }
+      }
+    },
+    "names.rule.disc": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disc (CD1, Disc 2)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Диск (CD1, Disc 2)"
+          }
+        }
+      }
+    },
+    "names.rule.discImage": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Game and disc images (NSP, CHD, ISO)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Образы игр и дисков (NSP, CHD, ISO)"
+          }
+        }
+      }
+    },
+    "names.rule.discography": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discography"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дискография"
+          }
+        }
+      }
+    },
+    "names.rule.disney": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disney+"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disney+"
+          }
+        }
+      }
+    },
+    "names.rule.djvu": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DjVu"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DjVu"
+          }
+        }
+      }
+    },
+    "names.rule.dlc": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DLC"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DLC"
+          }
+        }
+      }
+    },
+    "names.rule.dlcCount": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Number of DLCs (+5 DLC)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Число DLC (+5 DLC)"
+          }
+        }
+      }
+    },
+    "names.rule.documentary": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documentary"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Документальный"
+          }
+        }
+      }
+    },
+    "names.rule.dolbyVision": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolby Vision"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolby Vision"
+          }
+        }
+      }
+    },
+    "names.rule.dts": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DTS"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DTS"
+          }
+        }
+      }
+    },
+    "names.rule.dtsHD": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DTS-HD"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DTS-HD"
+          }
+        }
+      }
+    },
+    "names.rule.dtsHDMA": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DTS-HD Master Audio"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DTS-HD Master Audio"
+          }
+        }
+      }
+    },
+    "names.rule.dtsX": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DTS:X"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DTS:X"
+          }
+        }
+      }
+    },
+    "names.rule.dualAudio": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dual audio"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Две звуковые дорожки"
+          }
+        }
+      }
+    },
+    "names.rule.dub": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dub"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дубляж"
+          }
+        }
+      }
+    },
+    "names.rule.dubRussian": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dub (Russian names)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дубляж (русские названия)"
+          }
+        }
+      }
+    },
+    "names.rule.dvd": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DVD"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DVD"
+          }
+        }
+      }
+    },
+    "names.rule.dvdRip": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DVDRip"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DVDRip"
+          }
+        }
+      }
+    },
+    "names.rule.dvo": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Two-voice voice-over"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Двухголосый закадровый"
+          }
+        }
+      }
+    },
+    "names.rule.engSub": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "English subtitles"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Английские субтитры"
+          }
+        }
+      }
+    },
+    "names.rule.englishAudio": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "English audio"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Английская озвучка"
+          }
+        }
+      }
+    },
+    "names.rule.ep": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EP"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EP"
+          }
+        }
+      }
+    },
+    "names.rule.episodeBatch": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Episode batch ([01-12])"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пакет серий ([01-12])"
+          }
+        }
+      }
+    },
+    "names.rule.episodeDash": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Episode after a dash (- 05)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Серия после тире (- 05)"
+          }
+        }
+      }
+    },
+    "names.rule.episodeOfRussian": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Episode of total (3 из 10)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Серия из общего числа (3 из 10)"
+          }
+        }
+      }
+    },
+    "names.rule.episodeRange": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Episode range (S01E01-E03)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Диапазон серий (S01E01-E03)"
+          }
+        }
+      }
+    },
+    "names.rule.episodeWord": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Episode (Ep 05)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Серия (Ep 05)"
+          }
+        }
+      }
+    },
+    "names.rule.episodesOfRussian": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Episodes of total (1-8 из 10)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Серии из общего числа (1-8 из 10)"
+          }
+        }
+      }
+    },
+    "names.rule.episodesRussian": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Episodes (Серии 1-8)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Серии (Серии 1-8)"
+          }
+        }
+      }
+    },
+    "names.rule.epub": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EPUB"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EPUB"
+          }
+        }
+      }
+    },
+    "names.rule.extended": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extended"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Расширенная версия"
+          }
+        }
+      }
+    },
+    "names.rule.fansubGroup": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fansub group in leading brackets ([Name-Subs] …)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фансаб-группа в начальных скобках ([Name-Subs] …)"
+          }
+        }
+      }
+    },
+    "names.rule.fb2": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FB2"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FB2"
+          }
+        }
+      }
+    },
+    "names.rule.fileExtension": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File extension"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Расширение файла"
+          }
+        }
+      }
+    },
+    "names.rule.flac": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FLAC"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FLAC"
+          }
+        }
+      }
+    },
+    "names.rule.gog": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GOG"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GOG"
+          }
+        }
+      }
+    },
+    "names.rule.goty": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Game of the Year edition"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Издание «Игра года»"
+          }
+        }
+      }
+    },
+    "names.rule.groupRelease": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Release group (NLT-Release)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Релиз-группа (NLT-Release)"
+          }
+        }
+      }
+    },
+    "names.rule.handheld": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PSP / PS Vita"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PSP / PS Vita"
+          }
+        }
+      }
+    },
+    "names.rule.hardsub": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Burned-in subtitles"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вшитые субтитры"
+          }
+        }
+      }
+    },
+    "names.rule.hdRip": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HDRip"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HDRip"
+          }
+        }
+      }
+    },
+    "names.rule.hdr": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HDR / HDR10"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HDR / HDR10"
+          }
+        }
+      }
+    },
+    "names.rule.hdr10Plus": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HDR10+"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HDR10+"
+          }
+        }
+      }
+    },
+    "names.rule.hdtv": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HDTV"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HDTV"
+          }
+        }
+      }
+    },
+    "names.rule.hevc": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HEVC / H.265"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HEVC / H.265"
+          }
+        }
+      }
+    },
+    "names.rule.hiResFormat": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bit depth and sample rate (24/96)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрядность и частота (24/96)"
+          }
+        }
+      }
+    },
+    "names.rule.hlg": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HLG"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HLG"
+          }
+        }
+      }
+    },
+    "names.rule.imax": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IMAX"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IMAX"
+          }
+        }
+      }
+    },
+    "names.rule.issue": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comic issue (#12, 001)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выпуск комикса (#12, 001)"
+          }
+        }
+      }
+    },
+    "names.rule.japaneseAudio": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Japanese audio"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Японская озвучка"
+          }
+        }
+      }
+    },
+    "names.rule.knownGroup": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Well-known repack and release groups"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Известные группы релизов и репаков"
+          }
+        }
+      }
+    },
+    "names.rule.langSub": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other language subtitles"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Субтитры на других языках"
+          }
+        }
+      }
+    },
+    "names.rule.languageList": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language list ((En,Fr,De))"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Список языков ((En,Fr,De))"
+          }
+        }
+      }
+    },
+    "names.rule.languagePair": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interface languages ([Ru/En])"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Языки интерфейса ([Ru/En])"
+          }
+        }
+      }
+    },
+    "names.rule.leadingGroup": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Group in leading brackets ([Group] …)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Группа в начальных скобках ([Group] …)"
+          }
+        }
+      }
+    },
+    "names.rule.lectures": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Number of lectures"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Число лекций"
+          }
+        }
+      }
+    },
+    "names.rule.license": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licensed release"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Лицензия"
+          }
+        }
+      }
+    },
+    "names.rule.linux": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linux"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linux"
+          }
+        }
+      }
+    },
+    "names.rule.m4b": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "M4B audiobook"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аудиокнига M4B"
+          }
+        }
+      }
+    },
+    "names.rule.macOS": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS"
+          }
+        }
+      }
+    },
+    "names.rule.max": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Max"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Max"
+          }
+        }
+      }
+    },
+    "names.rule.mobi": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kindle (MOBI, AZW3)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kindle (MOBI, AZW3)"
+          }
+        }
+      }
+    },
+    "names.rule.mp3": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MP3"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MP3"
+          }
+        }
+      }
+    },
+    "names.rule.multiAudio": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Multiple audio languages"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Несколько языков озвучки"
+          }
+        }
+      }
+    },
+    "names.rule.multiLanguageCount": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Number of languages (MULTi10)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Число языков (MULTi10)"
+          }
+        }
+      }
+    },
+    "names.rule.multiSub": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Multiple subtitles"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Несколько субтитров"
+          }
+        }
+      }
+    },
+    "names.rule.musicRelease": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Music release type ((EP), [Single])"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тип музыкального релиза ((EP), [Single])"
+          }
+        }
+      }
+    },
+    "names.rule.mvo": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Multi-voice voice-over"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Многоголосый закадровый"
+          }
+        }
+      }
+    },
+    "names.rule.narrator": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Narrator (читает …, Narrated by …)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтец (читает …, Narrated by …)"
+          }
+        }
+      }
+    },
+    "names.rule.netflix": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netflix"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netflix"
+          }
+        }
+      }
+    },
+    "names.rule.nintendoSwitch": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nintendo Switch"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nintendo Switch"
+          }
+        }
+      }
+    },
+    "names.rule.openMatte": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Matte"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Matte"
+          }
+        }
+      }
+    },
+    "names.rule.otherAudio": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other audio formats"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Другие аудиоформаты"
+          }
+        }
+      }
+    },
+    "names.rule.otherAudioLanguage": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other audio languages"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Озвучка на других языках"
+          }
+        }
+      }
+    },
+    "names.rule.pc": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PC"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PC"
+          }
+        }
+      }
+    },
+    "names.rule.pdf": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF"
+          }
+        }
+      }
+    },
+    "names.rule.plainVersion": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version without v (3.2.1)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версия без v (3.2.1)"
+          }
+        }
+      }
+    },
+    "names.rule.playStation": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PlayStation (PS4, PS5)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PlayStation (PS4, PS5)"
+          }
+        }
+      }
+    },
+    "names.rule.portable": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portable"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Портативная версия"
+          }
+        }
+      }
+    },
+    "names.rule.publisher": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publisher (Издательство …)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Издательство (Издательство …)"
+          }
+        }
+      }
+    },
+    "names.rule.region": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Region ((USA), (Europe))"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Регион ((USA), (Europe))"
+          }
+        }
+      }
+    },
+    "names.rule.releasedBy": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Release author (от …)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автор релиза (от …)"
+          }
+        }
+      }
+    },
+    "names.rule.remastered": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remastered"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ремастер"
+          }
+        }
+      }
+    },
+    "names.rule.remux": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remux"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remux"
+          }
+        }
+      }
+    },
+    "names.rule.repack": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scene flags (REPACK, PROPER)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Метки сцены (REPACK, PROPER)"
+          }
+        }
+      }
+    },
+    "names.rule.repackBy": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repack author (RePack by …)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автор репака (RePack от …)"
+          }
+        }
+      }
+    },
+    "names.rule.res1080": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1080p"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1080p"
+          }
+        }
+      }
+    },
+    "names.rule.res480": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "480p"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "480p"
+          }
+        }
+      }
+    },
+    "names.rule.res4k": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4K / 2160p"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4K / 2160p"
+          }
+        }
+      }
+    },
+    "names.rule.res576": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "576p"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "576p"
+          }
+        }
+      }
+    },
+    "names.rule.res720": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "720p"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "720p"
+          }
+        }
+      }
+    },
+    "names.rule.res8k": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "8K"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "8K"
+          }
+        }
+      }
+    },
+    "names.rule.retroConsole": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retro consoles (SNES, GBA, Wii)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ретро-консоли (SNES, GBA, Wii)"
+          }
+        }
+      }
+    },
+    "names.rule.revision": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revision ((Rev 1))"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ревизия ((Rev 1))"
+          }
+        }
+      }
+    },
+    "names.rule.romFlag": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ROM flags ((Beta), (Unl))"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пометки ROM ((Beta), (Unl))"
+          }
+        }
+      }
+    },
+    "names.rule.romSet": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ROM set (No-Intro, Redump, TOSEC)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Набор ROM (No-Intro, Redump, TOSEC)"
+          }
+        }
+      }
+    },
+    "names.rule.romSetType": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ROM set type ((Merged))"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тип набора ROM ((Merged))"
+          }
+        }
+      }
+    },
+    "names.rule.rusSub": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Russian subtitles"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Русские субтитры"
+          }
+        }
+      }
+    },
+    "names.rule.russianAudio": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Russian audio"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Русская озвучка"
+          }
+        }
+      }
+    },
+    "names.rule.sampleRate": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sample rate (96 kHz)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Частота дискретизации (96 kHz)"
+          }
+        }
+      }
+    },
+    "names.rule.satRip": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satellite"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спутник"
+          }
+        }
+      }
+    },
+    "names.rule.season": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Season (S01)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сезон (S01)"
+          }
+        }
+      }
+    },
+    "names.rule.seasonEpisode": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Season and episode (S01E02)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сезон и серия (S01E02)"
+          }
+        }
+      }
+    },
+    "names.rule.seasonRange": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Season range (S01-S03)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Диапазон сезонов (S01-S03)"
+          }
+        }
+      }
+    },
+    "names.rule.seasonRussian": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Season (Сезон 2)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сезон (Сезон 2)"
+          }
+        }
+      }
+    },
+    "names.rule.seasonRussianSuffix": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Season (2 сезон)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сезон (2 сезон)"
+          }
+        }
+      }
+    },
+    "names.rule.seasonWord": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Season (Season 2)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сезон (Season 2)"
+          }
+        }
+      }
+    },
+    "names.rule.seasonWordRange": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Season range (Season 1-5)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Диапазон сезонов (Season 1-5)"
+          }
+        }
+      }
+    },
+    "names.rule.shortDate": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Short date after the studio (25.03.14)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Короткая дата после студии (25.03.14)"
+          }
+        }
+      }
+    },
+    "names.rule.sitePrefix": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website prefix"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Префикс сайта"
+          }
+        }
+      }
+    },
+    "names.rule.siteTag": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website tag"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Метка сайта"
+          }
+        }
+      }
+    },
+    "names.rule.specialEdition": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Special editions"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Особые издания"
+          }
+        }
+      }
+    },
+    "names.rule.steamRip": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SteamRip"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SteamRip"
+          }
+        }
+      }
+    },
+    "names.rule.studioBeforeDate": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Studio before a short date (Site.25.03.14)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Студия перед короткой датой (Site.25.03.14)"
+          }
+        }
+      }
+    },
+    "names.rule.subs": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subtitles"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Субтитры"
+          }
+        }
+      }
+    },
+    "names.rule.tenBit": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10-bit video"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10-битное видео"
+          }
+        }
+      }
+    },
+    "names.rule.theatrical": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Theatrical"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Театральная версия"
+          }
+        }
+      }
+    },
+    "names.rule.threeD": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3D"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3D"
+          }
+        }
+      }
+    },
+    "names.rule.trailingBracketGroup": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Group in trailing brackets (… [Group])"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Группа в конечных скобках (… [Group])"
+          }
+        }
+      }
+    },
+    "names.rule.trailingFansubGroup": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fansub group in trailing brackets (… [Name-Subs])"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фансаб-группа в конечных скобках (… [Name-Subs])"
+          }
+        }
+      }
+    },
+    "names.rule.trailingGroup": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Group after the last dash (…-GROUP)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Группа после последнего дефиса (…-GROUP)"
+          }
+        }
+      }
+    },
+    "names.rule.trueHD": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolby TrueHD"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolby TrueHD"
+          }
+        }
+      }
+    },
+    "names.rule.tvSystem": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAL / NTSC"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAL / NTSC"
+          }
+        }
+      }
+    },
+    "names.rule.ukrainianAudio": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukrainian audio"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Украинская озвучка"
+          }
+        }
+      }
+    },
+    "names.rule.unabridged": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unabridged / abridged"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Полная или сокращённая версия"
+          }
+        }
+      }
+    },
+    "names.rule.unrated": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unrated / Uncut"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Без цензуры"
+          }
+        }
+      }
+    },
+    "names.rule.update": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update (Update 5)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновление (Update 5)"
+          }
+        }
+      }
+    },
+    "names.rule.vbr": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MP3 VBR (V0)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MP3 VBR (V0)"
+          }
+        }
+      }
+    },
+    "names.rule.verified": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verified dump ([!])"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверенный дамп ([!])"
+          }
+        }
+      }
+    },
+    "names.rule.version": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version (v1.2.3)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версия (v1.2.3)"
+          }
+        }
+      }
+    },
+    "names.rule.vinyl": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vinyl rip"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оцифровка винила"
+          }
+        }
+      }
+    },
+    "names.rule.vo": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Single-voice voice-over"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Одноголосый закадровый"
+          }
+        }
+      }
+    },
+    "names.rule.volume": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volume (v01, Vol. 3, Том 2)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Том (v01, Vol. 3, Том 2)"
+          }
+        }
+      }
+    },
+    "names.rule.volumeRange": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volume range (v01-v12, Vol. 1-3)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Диапазон томов (v01-v12, Vol. 1-3)"
+          }
+        }
+      }
+    },
+    "names.rule.vostfr": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "French subtitles (VOSTFR)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Французские субтитры (VOSTFR)"
+          }
+        }
+      }
+    },
+    "names.rule.vp9": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VP9"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VP9"
+          }
+        }
+      }
+    },
+    "names.rule.web": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WEB"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WEB"
+          }
+        }
+      }
+    },
+    "names.rule.webDL": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WEB-DL"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WEB-DL"
+          }
+        }
+      }
+    },
+    "names.rule.webDLRip": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WEB-DLRip"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WEB-DLRip"
+          }
+        }
+      }
+    },
+    "names.rule.webRip": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WEBRip"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WEBRip"
+          }
+        }
+      }
+    },
+    "names.rule.windows": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Windows"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Windows"
+          }
+        }
+      }
+    },
+    "names.rule.x64": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "64-bit (x64)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "64-бит (x64)"
+          }
+        }
+      }
+    },
+    "names.rule.x86": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "32-bit (x86)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "32-бит (x86)"
+          }
+        }
+      }
+    },
+    "names.rule.xbox": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xbox"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xbox"
+          }
+        }
+      }
+    },
+    "names.rule.xvid": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "XviD / DivX"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "XviD / DivX"
+          }
+        }
+      }
+    },
+    "names.rule.year": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Year"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Год"
+          }
+        }
+      }
+    },
+    "names.rule.yearRange": {
+      "comment": "Built-in torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Year range"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Диапазон лет"
+          }
+        }
+      }
+    },
     "no encryption used when sending emails": {
       "localizations": {
         "be": {
