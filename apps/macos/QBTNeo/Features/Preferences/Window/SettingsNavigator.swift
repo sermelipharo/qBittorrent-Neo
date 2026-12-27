@@ -14,6 +14,7 @@ final class SettingsNavigator {
         didSet { if pane != oldValue, isPersistent { defaults.set(pane.rawValue, forKey: Self.lastPaneKey) } }
     }
     var segment = TransfersSegment.adding
+    var interfaceSegment = InterfaceSegment.mainWindow
     /// "Show advanced settings"; hiding never changes a value.
     var showsAdvanced: Bool {
         didSet { if showsAdvanced != oldValue, isPersistent { defaults.set(showsAdvanced, forKey: Self.showAdvancedKey) } }
@@ -70,6 +71,7 @@ final class SettingsNavigator {
     func reveal(_ spec: SettingSpec) {
         pane = spec.pane
         if let segment = spec.section.segment { self.segment = segment }
+        if let segment = spec.section.interfaceSegment { interfaceSegment = segment }
         if spec.needsAdvanced, !showsAdvanced { revealedSections.insert(spec.section) }
         if spec.tier == .disclosure { expandedDisclosures.insert(spec.section) }
         target = SettingTarget(anchor: spec.id, pane: spec.pane)
@@ -85,6 +87,7 @@ final class SettingsNavigator {
         revealedSections.formUnion(SettingsSection.allCases.filter { $0.pane == pane })
         if let spec {
             if let segment = spec.section.segment { self.segment = segment }
+            if let segment = spec.section.interfaceSegment { interfaceSegment = segment }
             if spec.tier == .disclosure { expandedDisclosures.insert(spec.section) }
             target = SettingTarget(anchor: spec.id, pane: pane)
         }

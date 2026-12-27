@@ -90,6 +90,11 @@ extension SettingsCatalog {
                         keywords: ["text colors", "progress bar color", "status color", "row color", "highlight"]),
             SettingSpec("Preferences/General/HideZeroValues", .torrentList, String(localized: "Hide zero and infinity values"),
                         keys: ["Preferences/General/HideZeroValues", "Preferences/General/HideZeroComboValues"]),
+            SettingSpec("GUI/TransferList/ViewMode", .torrentList,
+                        String(localized: "settings.viewMode", defaultValue: "Show torrents:", comment: "Settings: list or cards"),
+                        help: String(localized: "settings.viewMode.help", defaultValue: "Also in the View menu (⌘1, ⌘2).",
+                                     comment: "Settings: list or cards"),
+                        keywords: ["cards", "grid", "tiles", "list", "table", "view", "layout"]),
 
             SettingSpec("Preferences/Downloads/DblClOnTorDl", .doubleClick, String(localized: "Downloading torrents:"), keywords: ["double-click"]),
             SettingSpec("Preferences/Downloads/DblClOnTorFn", .doubleClick, String(localized: "Completed torrents:"), keywords: ["double-click"]),
@@ -121,6 +126,37 @@ extension SettingsCatalog {
             SettingSpec("app_instance_name", .window, String(localized: "Window title suffix:"), .advanced,
                         help: String(localized: "Helps tell several copies of the app apart."), keywords: ["instance name"],
                         check: .pref(\.advanced.appInstanceName)),
+        ] + torrentNames
+    }
+
+    /// Interface › Torrent Names (not in qBittorrent).
+    private static var torrentNames: [SettingSpec] {
+        let words = ["regex", "regular expression", "tags", "chips", "resolution", "1080p", "codec", "subtitles", "dub", "title"]
+        return [
+            SettingSpec("GUI/TorrentNames/Enabled", .torrentNames,
+                        String(localized: "settings.names.enabled", defaultValue: "Parse technical info from names",
+                               comment: "Settings: torrent names"),
+                        help: String(localized: "settings.names.enabled.help",
+                                     defaultValue: "Finds resolution, codecs, languages, episodes and more with the rules below.",
+                                     comment: "Settings: torrent names"),
+                        keywords: words),
+            SettingSpec("GUI/TorrentNames/SemiboldTitles", .torrentNames,
+                        String(localized: "settings.names.semibold", defaultValue: "List: show titles in semibold",
+                               comment: "Settings: torrent names"),
+                        keywords: ["bold", "emphasis", "title"]),
+            SettingSpec("GUI/TorrentNames/CardTags", .torrentNames,
+                        String(localized: "settings.names.cardTags", defaultValue: "Cards: show technical info as tags",
+                               comment: "Settings: torrent names"),
+                        keywords: ["chips", "tags", "cards"]),
+            SettingSpec("GUI/TorrentNames/YearAsTag", .torrentNames,
+                        String(localized: "settings.names.yearTag", defaultValue: "Show the year as a tag",
+                               comment: "Settings: torrent names"),
+                        help: String(localized: "settings.names.yearTag.help", defaultValue: "Otherwise the year stays in the title.",
+                                     comment: "Settings: torrent names"),
+                        keywords: ["year", "date"]),
+            SettingSpec("GUI/TorrentNames/Rules", .nameRules,
+                        String(localized: "settings.names.rules", defaultValue: "Name rules:", comment: "Settings: torrent names"),
+                        keywords: words + ["patterns", "import", "export", "reset"]),
         ]
     }
 }

@@ -15,6 +15,10 @@ struct MainToolbar: ToolbarContent {
         ToolbarItem {
             TransferViewModePicker(gui: model.gui)
         }
+        // In the list and the cards alike, so switching never moves the switch.
+        ToolbarItem {
+            TransferSortMenu(list: model.list, queueingEnabled: model.queueingEnabled)
+        }
         ToolbarItemGroup {
             CommandToolbarButton(.remove, model: model)
         }

@@ -56,6 +56,9 @@ enum FeatureSnapshotCatalog {
             Entry(name: "about", title: AppWindowID.about.title, size: FeatureDesign.Window.aboutSize) { _ in
                 AnyView(AboutWindow())
             },
+            Entry(name: "namerules", title: InterfaceSegment.torrentNames.title, size: CGSize(width: 820, height: 760)) { model in
+                AnyView(NameRulesEditor(names: model.names))
+            },
             Entry(name: "cookies", title: AppWindowID.cookies.title, size: CGSize(width: 760, height: 420)) { _ in
                 AnyView(CookiesWindow())
             },

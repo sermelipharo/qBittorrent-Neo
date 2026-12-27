@@ -19,6 +19,10 @@ struct ViewCommands: View {
                       comment: "View menu: cards combine a season's episodes that were added as separate torrents"),
                isOn: $gui.groupEpisodes)
             .disabled(model.lock.isLocked || gui.transferViewMode != .cards)
+        Menu(TransferSortMenu.title) {
+            TransferSortFields(list: model.list, queueingEnabled: model.queueingEnabled)
+        }
+        .disabled(model.lock.isLocked)
         Divider()
         Button(String(localized: "palette.menu", defaultValue: "Command Palette…", comment: "View menu item opening the Command Palette"),
                systemImage: Symbol.command) { model.palette.toggle() }

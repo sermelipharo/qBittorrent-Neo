@@ -8,6 +8,8 @@ enum SettingsSection: String, CaseIterable, Identifiable {
     case startup, defaultApp, dockMenuBar, notifications, powerManagement, confirmations, updates, language
     // Interface
     case appearance, torrentList, doubleClick, sidebar, torrentDetails, statusBar, peersList, window
+    // Interface › Torrent Names
+    case torrentNames, nameRules
     // Transfers › Adding
     case saveLocation, addingTorrents, watchedFolders, duplicateTorrents, torrentFiles, extraTrackers
     // Transfers › Files
@@ -36,7 +38,8 @@ enum SettingsSection: String, CaseIterable, Identifiable {
     var pane: SettingsPane {
         switch self {
         case .startup, .defaultApp, .dockMenuBar, .notifications, .powerManagement, .confirmations, .updates, .language: .general
-        case .appearance, .torrentList, .doubleClick, .sidebar, .torrentDetails, .statusBar, .peersList, .window: .interface
+        case .appearance, .torrentList, .doubleClick, .sidebar, .torrentDetails, .statusBar, .peersList, .window,
+             .torrentNames, .nameRules: .interface
         case .saveLocation, .addingTorrents, .watchedFolders, .duplicateTorrents, .torrentFiles, .extraTrackers,
              .removingTorrents, .filesOnDisk, .categories, .runProgram, .seedingLimits, .queue, .checking,
              .search, .rss, .smartEpisodeFilter: .transfers
@@ -55,6 +58,14 @@ enum SettingsSection: String, CaseIterable, Identifiable {
         case .removingTorrents, .filesOnDisk, .categories, .runProgram: .files
         case .seedingLimits, .queue, .checking: .seedingQueue
         case .search, .rss, .smartEpisodeFilter: .searchRSS
+        default: nil
+        }
+    }
+
+    var interfaceSegment: InterfaceSegment? {
+        switch self {
+        case .appearance, .torrentList, .doubleClick, .sidebar, .torrentDetails, .statusBar, .peersList, .window: .mainWindow
+        case .torrentNames, .nameRules: .torrentNames
         default: nil
         }
     }
@@ -90,6 +101,8 @@ enum SettingsSection: String, CaseIterable, Identifiable {
         case .statusBar: String(localized: "Status Bar")
         case .peersList: String(localized: "Peers List")
         case .window: String(localized: "Window")
+        case .torrentNames: String(localized: "settings.section.torrentNames", defaultValue: "Torrent Names", comment: "Settings section")
+        case .nameRules: String(localized: "settings.section.nameRules", defaultValue: "Rules", comment: "Settings section: torrent name rules")
         case .saveLocation: String(localized: "Save Location")
         case .addingTorrents: String(localized: "When adding a torrent")
         case .watchedFolders: String(localized: "Watched Folders")

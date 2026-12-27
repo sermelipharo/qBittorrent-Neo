@@ -27,6 +27,8 @@ enum UIScenarios {
             case "tables": try await tables(driver)
             case "cards": try await cards(driver)
             case "cards-groups": try await cardsGroups(driver)
+            case "sorting": try await sorting(driver)
+            case "name-rules": try await nameRules(driver)
             case "palette": try await palette(driver)
             default: throw UIDriver.Failure(description: "unknown scenario \(name)")
             }

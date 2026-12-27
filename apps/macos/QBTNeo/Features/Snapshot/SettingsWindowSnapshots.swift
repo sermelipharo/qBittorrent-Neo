@@ -12,6 +12,7 @@ struct SettingsWindowSnapshots {
         let name: String
         var pane: SettingsPane
         var segment = TransfersSegment.adding
+        var interfaceSegment = InterfaceSegment.mainWindow
         var showsAdvanced = false
         var query = ""
         /// Changes the core's preferences while the state is shown (turns on the rows that depend on a switch).
@@ -20,6 +21,7 @@ struct SettingsWindowSnapshots {
 
     private var states: [State] {
         SettingsPane.allCases.map { State(name: "settings-\($0.rawValue)", pane: $0) } + [
+            State(name: "settings-interface-names", pane: .interface, interfaceSegment: .torrentNames),
             State(name: "settings-transfers-files", pane: .transfers, segment: .files),
             State(name: "settings-transfers-seeding", pane: .transfers, segment: .seedingQueue),
             State(name: "settings-transfers-searchrss", pane: .transfers, segment: .searchRSS),
@@ -71,6 +73,7 @@ struct SettingsWindowSnapshots {
         for state in wanted {
             navigator.pane = state.pane
             navigator.segment = state.segment
+            navigator.interfaceSegment = state.interfaceSegment
             navigator.showsAdvanced = state.showsAdvanced
             navigator.query = state.query
             let original = model.client?.preferences()

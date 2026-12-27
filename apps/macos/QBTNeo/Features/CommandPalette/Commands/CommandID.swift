@@ -4,6 +4,9 @@ import Foundation
 enum CommandID: String, CaseIterable, Sendable {
     // File
     case viewAsList, viewAsCards
+    case sortByQueue, sortByName, sortByStatus, sortByProgress, sortBySize, sortByDownSpeed, sortByUpSpeed, sortByETA
+    case sortByRatio, sortBySeeds, sortByPeers, sortByCategory, sortByAddedOn, sortByCompletedOn, sortByLastActivity, sortNamesByFullName, sortNamesByTitle
+    case sortAscending, sortDescending
     case addTorrentFile, addTorrentLink
     // Torrents
     case start, stop, forceStart, remove, forceRecheck, forceReannounce

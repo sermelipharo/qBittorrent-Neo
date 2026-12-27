@@ -76,6 +76,8 @@ enum SettingsCatalogCheck {
             .notificationsEnabled, .notifyTorrentAdded,
             .downloadTrackerFavicon, .savePathHistoryLength, .speedGraphsEnabled, .rssEnabled, .searchEnabled,
             .closeSearchTabWithMiddleClick, .lockPasswordHash,
+            .transferViewMode, .parseTorrentNames, .torrentNamesSemiboldTitles, .torrentNamesCardTags, .torrentNamesYearAsTag,
+            .torrentNameRules,
         ]
         return gui.map(\.rawValue) + [
             FeatureDefaults.searchHistoryLength,

@@ -241885,6 +241885,17 @@
         }
       }
     },
+    "Sort by %@": {
+      "comment": "Command Palette: sort torrents by a field",
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сортировать по: %@"
+          }
+        }
+      }
+    },
     "Some search engines reported errors:": {
       "localizations": {
         "ru": {
@@ -342959,6 +342970,78 @@
         }
       }
     },
+    "settings.names.editRules": {
+      "comment": "Settings: opens the name rules editor",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit Rules…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Изменить правила…"
+          }
+        }
+      }
+    },
+    "settings.names.summary.custom": {
+      "comment": "Settings: name rules summary",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld of %lld rules on (edited)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Включено правил: %1$lld из %2$lld (изменены)"
+          }
+        }
+      }
+    },
+    "settings.names.summary.builtIn": {
+      "comment": "Settings: name rules summary",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld built-in rules"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Встроенных правил: %lld"
+          }
+        }
+      }
+    },
+    "settings.names.preview": {
+      "comment": "Settings: name parsing preview",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preview:"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пример:"
+          }
+        }
+      }
+    },
     "names.rule.aac": {
       "comment": "Built-in torrent name rule",
       "extractionState": "extracted_with_value",
@@ -346703,6 +346786,24 @@
         }
       }
     },
+    "palette.keywords.sort": {
+      "comment": "Command Palette search words, comma-separated",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "order, arrange"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "сортировка, порядок, упорядочить, sort, order"
+          }
+        }
+      }
+    },
     "palette.keywords.options": {
       "comment": "Command Palette search words, comma-separated",
       "extractionState": "extracted_with_value",
@@ -348574,12 +348675,192 @@
         }
       }
     },
+    "sort.names": {
+      "comment": "Sort By: how names are compared",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort Names By"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сортировать имена"
+          }
+        }
+      }
+    },
+    "sort.names.full": {
+      "comment": "Sort By: compare the whole torrent names",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full Name"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "По полному имени"
+          }
+        }
+      }
+    },
+    "sort.names.title": {
+      "comment": "Sort By: compare the parsed titles (the semibold part), skipping a leading article",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Title, Ignoring “The”"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "По названию, без «The»"
+          }
+        }
+      }
+    },
     "smtp.example.com:465 - connect to server smtp.example.com on port 465": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "smtp.example.com:465 — подключиться к серверу smtp.example.com на порт 465"
+          }
+        }
+      }
+    },
+    "sort.ascending": {
+      "comment": "Sort By: smallest, earliest or A first",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ascending"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "По возрастанию"
+          }
+        }
+      }
+    },
+    "sort.command.ascending": {
+      "comment": "Command Palette: sort torrents in ascending order",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort Ascending"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сортировать по возрастанию"
+          }
+        }
+      }
+    },
+    "sort.command.descending": {
+      "comment": "Command Palette: sort torrents in descending order",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort Descending"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сортировать по убыванию"
+          }
+        }
+      }
+    },
+    "sort.descending": {
+      "comment": "Sort By: largest, latest or Z first",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descending"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "По убыванию"
+          }
+        }
+      }
+    },
+    "sort.direction": {
+      "comment": "Sort By: the ascending / descending choice",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Order"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Порядок"
+          }
+        }
+      }
+    },
+    "sort.field.queuePosition": {
+      "comment": "Sort By: the queue position field",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Queue Position"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Позиция в очереди"
+          }
+        }
+      }
+    },
+    "sort.menu": {
+      "comment": "Toolbar and View menu: choose the transfer list's sort order",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort By"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сортировать по"
           }
         }
       }
@@ -350261,6 +350542,312 @@
     "≠": {
       "shouldTranslate": false
     },
+    "names.editor.name": {
+      "comment": "Name rules editor field",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name:"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Название:"
+          }
+        }
+      }
+    },
+    "names.editor.category": {
+      "comment": "Name rules editor field",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Category:"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Категория:"
+          }
+        }
+      }
+    },
+    "names.editor.pattern": {
+      "comment": "Name rules editor field",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pattern:"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Шаблон:"
+          }
+        }
+      }
+    },
+    "names.editor.pattern.help": {
+      "comment": "Name rules editor help",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A regular expression, matched as a whole token: letters and digits never touch it. {lang} stands for any language code or name (en, eng, French, Français)."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Регулярное выражение, совпадающее с целым фрагментом: буквы и цифры не примыкают к нему. {lang} — любой код или название языка (en, eng, French, Français)."
+          }
+        }
+      }
+    },
+    "names.editor.template": {
+      "comment": "Name rules editor field",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tag text:"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Текст метки:"
+          }
+        }
+      }
+    },
+    "names.editor.template.prompt": {
+      "comment": "Name rules editor placeholder",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The matched text"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Найденный текст"
+          }
+        }
+      }
+    },
+    "names.editor.template.help": {
+      "comment": "Name rules editor help",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "$1, $2… insert the pattern's groups; $0 is the whole match."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "$1, $2… вставляют группы шаблона; $0 — всё совпадение."
+          }
+        }
+      }
+    },
+    "names.editor.caseSensitive": {
+      "comment": "Name rules editor option",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Case sensitive"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "С учётом регистра"
+          }
+        }
+      }
+    },
+    "names.newRule": {
+      "comment": "Name of a new torrent name rule",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Rule"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Новое правило"
+          }
+        }
+      }
+    },
+    "names.import.done": {
+      "comment": "Name rules import",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported %lld rules."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Импортировано правил: %lld."
+          }
+        }
+      }
+    },
+    "names.import.disabled": {
+      "comment": "Name rules import",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported %lld rules; %lld didn't pass the checks and were switched off."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Импортировано правил: %1$lld; не прошли проверку и выключены: %2$lld."
+          }
+        }
+      }
+    },
+    "names.import.tooLarge": {
+      "comment": "Name rules import",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file is larger than 1 MB."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файл больше 1 МБ."
+          }
+        }
+      }
+    },
+    "names.import.notRules": {
+      "comment": "Name rules import",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file doesn't contain torrent name rules."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В файле нет правил названий торрентов."
+          }
+        }
+      }
+    },
+    "names.import.tooMany": {
+      "comment": "Name rules import",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file has more than %lld rules."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В файле больше %lld правил."
+          }
+        }
+      }
+    },
+    "names.save.failed": {
+      "comment": "Name rules editor: a rule failed validation",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix “%@” or switch it off."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исправьте «%@» или выключите это правило."
+          }
+        }
+      }
+    },
+    "settings.interface.mainWindow": {
+      "comment": "Settings › Interface segment",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Main Window"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Главное окно"
+          }
+        }
+      }
+    },
+    "settings.interface.torrentNames": {
+      "comment": "Settings › Interface segment",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Torrent Names"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Названия торрентов"
+          }
+        }
+      }
+    },
     "Credits": {
       "localizations": {
         "ru": {
@@ -351483,6 +352070,429 @@
           "stringUnit": {
             "state": "translated",
             "value": "осталось %@"
+          }
+        }
+      }
+    },
+    "settings.section.torrentNames": {
+      "comment": "Settings section",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Torrent Names"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Названия торрентов"
+          }
+        }
+      }
+    },
+    "settings.section.nameRules": {
+      "comment": "Settings section: torrent name rules",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Правила"
+          }
+        }
+      }
+    },
+    "settings.viewMode": {
+      "comment": "Settings: list or cards",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show torrents:"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показывать торренты:"
+          }
+        }
+      }
+    },
+    "settings.viewMode.help": {
+      "comment": "Settings: list or cards",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Also in the View menu (⌘1, ⌘2)."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Также в меню «Вид» (⌘1, ⌘2)."
+          }
+        }
+      }
+    },
+    "settings.names.enabled": {
+      "comment": "Settings: torrent names",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parse technical info from names"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разбирать технические данные в названиях"
+          }
+        }
+      }
+    },
+    "settings.names.enabled.help": {
+      "comment": "Settings: torrent names",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finds resolution, codecs, languages, episodes and more with the rules below."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Находит разрешение, кодеки, языки, серии и другое по правилам ниже."
+          }
+        }
+      }
+    },
+    "settings.names.semibold": {
+      "comment": "Settings: torrent names",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "List: show titles in semibold"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Список: названия полужирным"
+          }
+        }
+      }
+    },
+    "settings.names.cardTags": {
+      "comment": "Settings: torrent names",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cards: show technical info as tags"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Карточки: технические данные в виде меток"
+          }
+        }
+      }
+    },
+    "settings.names.yearTag": {
+      "comment": "Settings: torrent names",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the year as a tag"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показывать год меткой"
+          }
+        }
+      }
+    },
+    "settings.names.yearTag.help": {
+      "comment": "Settings: torrent names",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otherwise the year stays in the title."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Иначе год остаётся в названии."
+          }
+        }
+      }
+    },
+    "settings.names.rules": {
+      "comment": "Settings: torrent names",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name rules:"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Правила названий:"
+          }
+        }
+      }
+    },
+    "names.export.filename": {
+      "comment": "Default file name of exported name rules",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Torrent Name Rules"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Правила названий торрентов"
+          }
+        }
+      }
+    },
+    "names.editor.title": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Torrent Name Rules"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Правила названий торрентов"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готово"
+          }
+        }
+      }
+    },
+    "names.editor.intro": {
+      "comment": "Name rules editor",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules run from top to bottom; text a rule matches is not matched again. Drag rules to change the order."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Правила применяются сверху вниз; текст, найденный одним правилом, другие уже не находят. Порядок меняется перетаскиванием."
+          }
+        }
+      }
+    },
+    "names.editor.add": {
+      "comment": "Name rules editor",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Rule"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавить правило"
+          }
+        }
+      }
+    },
+    "names.editor.remove": {
+      "comment": "Name rules editor",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove Rule"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить правило"
+          }
+        }
+      }
+    },
+    "names.editor.count": {
+      "comment": "Name rules editor: enabled rules",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld of %lld on"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Включено: %1$lld из %2$lld"
+          }
+        }
+      }
+    },
+    "names.editor.import": {
+      "comment": "Name rules editor",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import Rules…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Импортировать правила…"
+          }
+        }
+      }
+    },
+    "names.editor.export": {
+      "comment": "Name rules editor",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Rules…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспортировать правила…"
+          }
+        }
+      }
+    },
+    "names.editor.reset": {
+      "comment": "Name rules editor",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset to Built-in Rules"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вернуть встроенные правила"
+          }
+        }
+      }
+    },
+    "names.editor.more": {
+      "comment": "Name rules editor menu",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ещё"
+          }
+        }
+      }
+    },
+    "names.editor.preview": {
+      "comment": "Name rules editor preview field",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try a name:"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверить название:"
+          }
+        }
+      }
+    },
+    "names.preview.noTags": {
+      "comment": "Settings preview: no technical info was found in a name",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No technical info found"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Технических данных не найдено"
           }
         }
       }
