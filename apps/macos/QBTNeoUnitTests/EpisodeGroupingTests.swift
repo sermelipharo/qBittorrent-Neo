@@ -104,7 +104,7 @@ struct EpisodeGroupingTests {
     func grid() {
         let names = ["Quiet Orbit", show("S01E01"), show("S01E02"), "Paper Mountains", "Example Manga"]
         let list = entries(names, expanded: true) // 0 | 1 group, 2-3 rows | 4 | 5
-        let metrics = CardGrid.Metrics(spacing: 12, stackInset: 8, trayInset: 6, episodeHeight: 28)
+        let metrics = CardGrid.Metrics(spacing: 12, stackStep: 4, trayInset: 6, episodeHeight: 28)
         let grid = CardGrid(entries: list.entries, columns: 3, cardWidth: 100, rowHeights: [80, 90], metrics: metrics)
         #expect(grid.bands == [[0, 1, 4], [2], [3], [5]])
         #expect(grid.trays == [.init(groupIndex: 1, frame: CGRect(x: 12, y: 104, width: 324, height: 68), pointerX: 174)])
@@ -123,6 +123,14 @@ struct EpisodeGroupingTests {
 
         let closed = CardGrid(entries: entries(names).entries, columns: 3, cardWidth: 100, rowHeights: [80, 90], metrics: metrics)
         #expect(closed.trays.isEmpty)
-        #expect(closed.frames[1].height == 88)
+        #expect(closed.frames[1].height == 84)
+    }
+
+    @Test("A collapsed group looks like as many cards as it has episodes, up to three", arguments: [(2, 84), (3, 88), (6, 88)])
+    func stack(episodes: Int, height: CGFloat) {
+        let names = (1...episodes).map { show("S01E0\($0)") }
+        let metrics = CardGrid.Metrics(spacing: 12, stackStep: 4, trayInset: 6, episodeHeight: 28)
+        let grid = CardGrid(entries: entries(names).entries, columns: 1, cardWidth: 100, rowHeights: [80], metrics: metrics)
+        #expect(grid.frames.map(\.height) == [height])
     }
 }

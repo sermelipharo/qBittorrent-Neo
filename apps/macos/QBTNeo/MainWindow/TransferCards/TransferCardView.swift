@@ -11,7 +11,7 @@ import AppKit
 /// with a summary, and each tag as a child with its category.
 ///
 /// A group of episodes has a button before the state symbol and one part of
-/// the progress bar per episode; while collapsed, two more cards show behind it.
+/// the progress bar per episode; while collapsed, one or two more cards show behind it.
 @MainActor
 final class TransferCardView: CardElementView {
     var content = TransferCardContent() {
@@ -43,7 +43,7 @@ final class TransferCardView: CardElementView {
     /// The card itself; a collapsed group's frame also holds the cards behind it.
     private var cardRect: CGRect {
         var rect = bounds
-        if content.isExpanded == false { rect.size.height -= TransferCardMetrics.stackInset }
+        rect.size.height -= CGFloat(content.cardsBehind) * TransferCardMetrics.stackStep
         return rect
     }
 
@@ -116,7 +116,7 @@ final class TransferCardView: CardElementView {
     private func drawBackground() {
         let radius = TransferCardMetrics.cornerRadius
         let card = cardRect
-        if content.isExpanded == false { drawStack(behind: card) }
+        drawStack(behind: card)
         let path = NSBezierPath(continuousRect: card.insetBy(dx: 0.5, dy: 0.5), radius: radius)
         NSColor.quaternarySystemFill.setFill()
         path.fill()
@@ -141,12 +141,12 @@ final class TransferCardView: CardElementView {
         }
     }
 
-    /// The edges of two more cards below a collapsed group's card. The fills
-    /// are translucent, so each is clipped to what the card in front leaves.
+    /// The edges of the cards below a collapsed group's card. The fills are
+    /// translucent, so each is clipped to what the card in front leaves.
     private func drawStack(behind card: CGRect) {
         let radius = TransferCardMetrics.cornerRadius
         var front = card
-        for _ in 0..<2 {
+        for _ in 0..<content.cardsBehind {
             var behind = front.insetBy(dx: TransferCardMetrics.stackNarrowing, dy: 0)
             behind.origin.y += TransferCardMetrics.stackStep
             NSGraphicsContext.saveGraphicsState()

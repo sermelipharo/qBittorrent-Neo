@@ -17,6 +17,8 @@ enum CardSnapshots {
             groupEntry("cards-group", size: CGSize(width: 1_000, height: 1_500), isExpanded: false),
             groupEntry("cards-group-open", size: CGSize(width: 1_000, height: 1_500), isExpanded: true),
             groupEntry("cards-group-narrow", size: CGSize(width: narrow.width, height: 2_300), isExpanded: true),
+            // Last: its search stays on.
+            groupEntry("cards-group-two", size: CGSize(width: 1_000, height: 220), isExpanded: false, search: "Harbor.*E0[12]"),
         ]
     }
 
@@ -30,11 +32,13 @@ enum CardSnapshots {
     }
 
     /// The demo season's episodes as one card, closed or open with one episode selected.
-    private static func groupEntry(_ name: String, size: CGSize, isExpanded: Bool) -> FeatureSnapshotCatalog.Entry {
+    private static func groupEntry(_ name: String, size: CGSize, isExpanded: Bool, search: String = "") -> FeatureSnapshotCatalog.Entry {
         FeatureSnapshotCatalog.Entry(name: name, title: AppWindowID.main.title, size: size) { model in
             let episodes = model.list.visibleItems.compactMap { item in
                 model.names.parsed(item.name).flatMap(EpisodeTag.init).map { (id: item.id, key: $0.key) }
             }
+            model.gui.useRegexFilter = !search.isEmpty
+            model.list.searchText = search
             model.gui.stateColorScope = .wholeRow
             model.gui.defaults.set(isExpanded ? Array(Set(episodes.map(\.key))) : [], forKey: GUIPreferenceKey.expandedEpisodeGroups.rawValue)
             model.list.selection = isExpanded ? Set(episodes.suffix(1).map(\.id)) : []

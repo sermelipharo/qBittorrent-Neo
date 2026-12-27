@@ -36,6 +36,9 @@ struct TransferCardContent: Equatable {
 
     var isGroup: Bool { isExpanded != nil }
 
+    /// The cards drawn behind a collapsed group's card.
+    var cardsBehind: Int { isExpanded == false ? EpisodeGroup.cardsBehind(episodes: episodeBars.count) : 0 }
+
     /// Speeds or an ETA to show: the card has a second status line.
     var hasActivity: Bool { !downloadText.isEmpty || !uploadText.isEmpty || !etaText.isEmpty }
 }

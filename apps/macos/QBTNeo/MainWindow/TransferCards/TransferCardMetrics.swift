@@ -41,12 +41,10 @@ import AppKit
 
     /// The button that opens a group's episodes, before the state symbol.
     static let disclosureSize = CGSize(width: 22, height: 18)
-    /// The two cards behind a collapsed group's card: how much further down
+    /// The cards behind a collapsed group's card: how much further down
     /// and narrower (on each side) each is than the one in front.
     static let stackStep: CGFloat = 4
     static let stackNarrowing: CGFloat = 7
-    /// Room for them below the card, inside its frame.
-    static let stackInset = 2 * stackStep
     /// Between an episode panel's edges and its rows, on every side.
     static let trayInset: CGFloat = 6
     static let episodeHeight: CGFloat = 28

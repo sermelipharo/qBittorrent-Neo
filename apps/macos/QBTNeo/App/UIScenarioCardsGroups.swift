@@ -91,10 +91,11 @@ extension UIScenarios {
         d.check(list.selection == all, "left goes back to the card")
 
         // Context menu and dragging.
+        list.selection = [episodes[0].id]
+        await d.pause(0.4)
+        // The point is taken last: the demo's live data can move the rows meanwhile.
         if let row = collection.item(at: path(3))?.view,
            let event = d.mouse(.rightMouseDown, at: row.convert(NSPoint(x: 200, y: 10), to: nil), in: window) {
-            list.selection = [episodes[0].id]
-            await d.pause(0.4)
             let menu = collection.menu(for: event)
             d.log("row menu: \(menu.map(UIDriver.menuSummary) ?? "none")")
             d.check(menu != nil && (collection.item(at: path(3)) as? EpisodeRowItem)?.row.isMenuTarget == true, "a row has the context menu")
@@ -130,6 +131,24 @@ extension UIScenarios {
         d.model.gui.groupEpisodes = true
         await d.pause(0.8)
         d.check(rebuilt?.numberOfItems(inSection: 0) == total + 1, "grouping again")
+
+        // Two episodes look like two cards, not three.
+        list.selection = []
+        d.model.gui.useRegexFilter = true
+        list.searchText = "Harbor.*E0[12]"
+        let filtered = await d.wait(timeout: 5) { list.visibleItems.count == 2 }
+        await d.pause(0.6)
+        if let rebuilt, let open = (rebuilt.item(at: IndexPath(item: 0, section: 0)) as? TransferCardItem)?.card, open.content.isExpanded == true,
+           let button = (open.accessibilityChildren() as? [NSAccessibilityElement])?.last {
+            _ = button.accessibilityPerformPress()
+            await d.pause(0.6)
+        }
+        let pair = (rebuilt?.item(at: IndexPath(item: 0, section: 0)) as? TransferCardItem)?.card.content
+        d.check(filtered && pair?.isExpanded == false && pair?.cardsBehind == 1, "one card behind a group of two (\(pair?.cardsBehind ?? -1))")
+        await d.shot("group-of-two")
+        list.searchText = ""
+        d.model.gui.useRegexFilter = false
+        _ = await d.wait(timeout: 5) { list.visibleItems.count == total }
     }
 }
 #endif

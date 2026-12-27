@@ -36,6 +36,12 @@ struct EpisodeGroup: Equatable, Sendable {
         self.chips = chips + first.tag.chips
     }
 
+    /// How many cards show behind a collapsed group's card: together one per
+    /// episode, up to three.
+    static func cardsBehind(episodes: Int) -> Int {
+        min(max(episodes - 1, 0), 2)
+    }
+
     /// "E01–E05, E07" for sorted episodes.
     static func summary(_ episodes: [ClosedRange<Int>]) -> String {
         var runs: [ClosedRange<Int>] = []

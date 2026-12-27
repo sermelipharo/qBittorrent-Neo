@@ -434,7 +434,7 @@ final class TransferCardsController: NSObject, NSCollectionViewDataSource, NSCol
         }
         let metrics = TransferCardMetrics.self
         return CardGrid(entries: entries, columns: columns, cardWidth: cardWidth, rowHeights: rows, metrics: CardGrid.Metrics(
-            spacing: metrics.spacing, stackInset: metrics.stackInset, trayInset: metrics.trayInset, episodeHeight: metrics.episodeHeight
+            spacing: metrics.spacing, stackStep: metrics.stackStep, trayInset: metrics.trayInset, episodeHeight: metrics.episodeHeight
         ))
     }
 

@@ -15,8 +15,8 @@ struct CardGrid: Equatable, Sendable {
 
     struct Metrics: Sendable {
         var spacing: CGFloat
-        /// Below a collapsed group's card, inside its frame: the cards behind it.
-        var stackInset: CGFloat
+        /// How far each card behind a collapsed group's card reaches below the one in front, inside the group's frame.
+        var stackStep: CGFloat
         var trayInset: CGFloat
         var episodeHeight: CGFloat
     }
@@ -41,7 +41,9 @@ struct CardGrid: Equatable, Sendable {
             let rowHeight = row < rowHeights.count ? rowHeights[row] : 0
             for (column, index) in band.enumerated() {
                 var frame = CGRect(x: spacing + CGFloat(column) * (cardWidth + spacing), y: y, width: cardWidth, height: rowHeight)
-                if case .group(_, false) = entries[index] { frame.size.height += metrics.stackInset }
+                if case .group(let group, false) = entries[index] {
+                    frame.size.height += CGFloat(EpisodeGroup.cardsBehind(episodes: group.members.count)) * metrics.stackStep
+                }
                 frames[index] = frame
             }
             bands.append(band)
