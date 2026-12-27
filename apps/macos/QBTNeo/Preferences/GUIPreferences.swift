@@ -30,6 +30,11 @@ final class GUIPreferences {
     var torrentContentDragEnabled: Bool { didSet { set(torrentContentDragEnabled, .torrentContentDragEnabled) } }
     var useRegexFilter: Bool { didSet { set(useRegexFilter, .useRegexFilter) } }
 
+    /// List or cards (not in qBittorrent).
+    var transferViewMode: TransferViewMode { didSet { set(transferViewMode.rawValue, .transferViewMode) } }
+    /// Cards combine a season's separately released episodes (not in qBittorrent).
+    var groupEpisodes: Bool { didSet { set(groupEpisodes, .groupEpisodes) } }
+
     // MARK: Torrent names
 
     /// "Parse technical info from names": titles and tags in the list and the cards.
@@ -151,6 +156,8 @@ final class GUIPreferences {
         separateTrackerStatusFilter = read.bool(.separateTrackerStatusFilter, false)
         torrentContentDragEnabled = read.bool(.torrentContentDragEnabled, false)
         useRegexFilter = read.bool(.useRegexFilter, false)
+        transferViewMode = TransferViewMode(rawValue: read.int(.transferViewMode, 0)) ?? .list
+        groupEpisodes = read.bool(.groupEpisodes, true)
         parseTorrentNames = read.bool(.parseTorrentNames, true)
         torrentNamesSemiboldTitles = read.bool(.torrentNamesSemiboldTitles, true)
         sortNamesByTitle = read.bool(.sortNamesByTitle, false)

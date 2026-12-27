@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// View menu: Command Palette, status bar, speed in title, feature windows,
+/// View menu: list or cards, Command Palette, status bar, speed in title, feature windows,
 /// log filter, statistics. Buttons come from the command registry.
 struct ViewCommands: View {
     let model: AppModel
@@ -8,6 +8,18 @@ struct ViewCommands: View {
 
     var body: some View {
         let context = CommandContext(selectionOf: model)
+        // Like Finder's "as Icons ⌘1 / as List ⌘2": the transfer list as a table or as cards.
+        ForEach(TransferViewMode.allCases) { mode in
+            Toggle(mode.title, isOn: Binding { gui.transferViewMode == mode } set: { _ in gui.transferViewMode = mode })
+                .keyboardShortcut(CommandRegistry[mode == .list ? .viewAsList : .viewAsCards].shortcut?.keyboardShortcut)
+        }
+        .disabled(model.lock.isLocked)
+        Divider()
+        Toggle(String(localized: "viewMode.groupEpisodes", defaultValue: "Group Episodes",
+                      comment: "View menu: cards combine a season's episodes that were added as separate torrents"),
+               isOn: $gui.groupEpisodes)
+            .disabled(model.lock.isLocked || gui.transferViewMode != .cards)
+        Divider()
         Button(String(localized: "palette.menu", defaultValue: "Command Palette…", comment: "View menu item opening the Command Palette"),
                systemImage: Symbol.command) { model.palette.toggle() }
             .keyboardShortcut("k")

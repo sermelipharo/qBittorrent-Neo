@@ -12,6 +12,9 @@ struct MainToolbar: ToolbarContent {
             CommandToolbarButton(.addTorrentFile, model: model)
             CommandToolbarButton(.addTorrentLink, model: model)
         }
+        ToolbarItem {
+            TransferViewModePicker(gui: model.gui)
+        }
         ToolbarItemGroup {
             CommandToolbarButton(.remove, model: model)
         }

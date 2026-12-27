@@ -182,6 +182,7 @@ targets:
       - path: QBTNeoUnitTests
       # Pure logic shared with the app (no app host needed).
       - path: QBTNeo/Features/TorrentNames/Parsing
+      - path: QBTNeo/MainWindow/TransferCards/Episodes
       - path: QBTNeo/Shared/Design/Symbol.swift
     settings:
       base:

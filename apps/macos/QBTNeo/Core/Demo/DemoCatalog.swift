@@ -175,6 +175,30 @@ enum DemoCatalog {
             name: "Agent 327 — Operation Barbershop (2017)", gib: 0.9, state: .stalledDownloading, progress: 0.05, category: "Movies/Blender Open Movies",
             hosts: ["tracker.opentrackr.org"], addedDaysAgo: 0.9
         ),
+        DemoSeed(
+            name: "Harbor.Lights.S01E01.1080p.WEB-DL.H.264-KITE", gib: 1.42, state: .uploading, progress: 1, category: "Series",
+            hosts: ["tracker.example.org"], addedDaysAgo: 6, upKiB: 310
+        ),
+        DemoSeed(
+            name: "Harbor.Lights.S01E02.1080p.WEB-DL.H.264-KITE", gib: 1.38, state: .stalledUploading, progress: 1, category: "Series",
+            hosts: ["tracker.example.org"], addedDaysAgo: 5
+        ),
+        DemoSeed(
+            name: "Harbor.Lights.S01E03.1080p.WEB-DL.H.264-KITE", gib: 1.45, state: .uploading, progress: 1, category: "Series",
+            hosts: ["tracker.example.org"], addedDaysAgo: 4, upKiB: 96
+        ),
+        DemoSeed(
+            name: "Harbor.Lights.S01E04.1080p.WEB-DL.H.264-KITE", gib: 1.40, state: .stalledUploading, progress: 1, category: "Series",
+            hosts: ["tracker.example.org"], addedDaysAgo: 3
+        ),
+        DemoSeed(
+            name: "Harbor.Lights.S01E05.1080p.WEB-DL.H.264-KITE", gib: 1.39, state: .downloading, progress: 0.62, category: "Series",
+            hosts: ["tracker.example.org"], addedDaysAgo: 2, downKiB: 8_600
+        ),
+        DemoSeed(
+            name: "Harbor.Lights.S01E06.1080p.WEB-DL.H.264-KITE", gib: 1.41, state: .queuedDownloading, progress: 0, category: "Series",
+            hosts: ["tracker.example.org"], addedDaysAgo: 1
+        ),
     ]
 
     // MARK: Names for the 2,000-torrent stress data set

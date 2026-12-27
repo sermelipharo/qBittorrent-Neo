@@ -10,23 +10,8 @@ extension UIScenarios {
         try await waitRunning(d)
         _ = await d.wait(timeout: 20) { !d.model.list.visibleItems.isEmpty }
         d.log("windows: \(NSApp.windows.map { "\(type(of: $0))'\($0.title)' visible=\($0.isVisible)" }) main=\(d.model.mainWindow != nil)")
-        _ = await d.wait(timeout: 10) { d.model.mainWindow != nil }
-        var hosted: NSWindow?
-        if d.model.mainWindow == nil {
-            // Launched in the background through `open --env`, SwiftUI may not present the main window:
-            // host the same view in a window that is never activated.
-            let controller = NSHostingController(rootView: MainWindow().environment(d.model).environment(d.model.gui)
-                .frame(width: 1_280, height: 800))
-            let window = NSWindow(contentViewController: controller)
-            window.styleMask = [.titled, .closable, .resizable, .fullSizeContentView]
-            window.setContentSize(CGSize(width: 1_280, height: 800))
-            window.isReleasedWhenClosed = false
-            window.orderFrontRegardless()
-            hosted = window
-            _ = await d.wait(timeout: 10) { d.model.mainWindow != nil }
-        }
+        let (window, hosted) = try await presentedMainWindow(d)
         defer { hosted?.close() }
-        let window = try mainWindow(d)
         await d.ensureKey(window)
         let table = try transferTable(d)
         let list = d.model.list

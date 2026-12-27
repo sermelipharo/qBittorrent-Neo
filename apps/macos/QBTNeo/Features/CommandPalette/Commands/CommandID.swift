@@ -3,6 +3,7 @@ import Foundation
 /// Stable command identifiers (also the keys of the palette's recent items).
 enum CommandID: String, CaseIterable, Sendable {
     // File
+    case viewAsList, viewAsCards
     case addTorrentFile, addTorrentLink
     // Torrents
     case start, stop, forceStart, remove, forceRecheck, forceReannounce

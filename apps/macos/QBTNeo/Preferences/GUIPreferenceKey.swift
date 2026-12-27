@@ -80,6 +80,13 @@ enum GUIPreferenceKey: String, CaseIterable {
     /// Column order, widths and visibility of the transfer list (`TableColumnLayout` JSON).
     case transferListColumns = "TransferList/Columns"
 
+    /// The transfer list as a table or as cards (`TransferViewMode`; not in qBittorrent).
+    case transferViewMode = "GUI/TransferList/ViewMode"
+    /// Cards combine a season's separately released episodes (not in qBittorrent).
+    case groupEpisodes = "GUI/TransferList/GroupEpisodes"
+    /// Open episode groups (`EpisodeTag.key`; not in qBittorrent).
+    case expandedEpisodeGroups = "GUI/TransferList/ExpandedEpisodeGroups"
+
     // Torrent names (not in qBittorrent)
     case parseTorrentNames = "GUI/TorrentNames/Enabled"
     case torrentNamesSemiboldTitles = "GUI/TorrentNames/SemiboldTitles"

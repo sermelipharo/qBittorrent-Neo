@@ -1,5 +1,6 @@
 #if DEBUG
 import AppKit
+import SwiftUI
 
 /// Scripted end-to-end scenarios run through `UIDriver` (DEBUG only): dispatcher and shared helpers.
 @MainActor
@@ -24,6 +25,8 @@ enum UIScenarios {
             case "ubuntu": try await ubuntu(driver)
             case "remove-probe": try await removeProbe(driver)
             case "tables": try await tables(driver)
+            case "cards": try await cards(driver)
+            case "cards-groups": try await cardsGroups(driver)
             case "palette": try await palette(driver)
             default: throw UIDriver.Failure(description: "unknown scenario \(name)")
             }
@@ -68,6 +71,22 @@ enum UIScenarios {
     static func mainWindow(_ d: UIDriver) throws -> NSWindow {
         guard let window = d.model.mainWindow else { throw UIDriver.Failure(description: "no main window") }
         return window
+    }
+
+    /// The main window. Launched in the background, SwiftUI may not present it:
+    /// then the same view in a window that is never activated, for the caller to close.
+    static func presentedMainWindow(_ d: UIDriver) async throws -> (window: NSWindow, hosted: NSWindow?) {
+        _ = await d.wait(timeout: 10) { d.model.mainWindow != nil }
+        if let window = d.model.mainWindow { return (window, nil) }
+        let controller = NSHostingController(rootView: MainWindow().environment(d.model).environment(d.model.gui)
+            .frame(width: 1_280, height: 800))
+        let window = NSWindow(contentViewController: controller)
+        window.styleMask = [.titled, .closable, .resizable, .fullSizeContentView]
+        window.setContentSize(CGSize(width: 1_280, height: 800))
+        window.isReleasedWhenClosed = false
+        window.orderFrontRegardless()
+        _ = await d.wait(timeout: 10) { d.model.mainWindow != nil }
+        return (try mainWindow(d), window)
     }
 
     static func transferTable(_ d: UIDriver) throws -> NSTableView {

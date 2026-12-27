@@ -23,7 +23,21 @@ extension CommandRegistry {
     }
 
     private static var viewCommands: [AppCommand] {
-        [
+        let viewWords = words(String(localized: "palette.keywords.viewMode", defaultValue: "layout, grid, table, tiles",
+                                     comment: "Command Palette search words, comma-separated"))
+        return [
+            AppCommand(.viewAsList, String(localized: "viewMode.command.list", defaultValue: "View as List",
+                                           comment: "Command Palette: show torrents as a table"),
+                       symbol: TransferViewMode.list.symbol, shortcut: CommandShortcut("1"), keywords: viewWords) {
+                $0.model.gui.transferViewMode = .list
+            }
+            .state { $0.gui.transferViewMode == .list },
+            AppCommand(.viewAsCards, String(localized: "viewMode.command.cards", defaultValue: "View as Cards",
+                                            comment: "Command Palette: show torrents as cards"),
+                       symbol: TransferViewMode.cards.symbol, shortcut: CommandShortcut("2"), keywords: viewWords) {
+                $0.model.gui.transferViewMode = .cards
+            }
+            .state { $0.gui.transferViewMode == .cards },
             AppCommand(.alternativeSpeedLimits, String(localized: "Alternative Speed Limits"), symbol: Symbol.tortoise,
                        shortcut: CommandShortcut("t", [.command, .shift]),
                        keywords: words(String(localized: "palette.keywords.altSpeed", defaultValue: "turtle, slow, throttle",
