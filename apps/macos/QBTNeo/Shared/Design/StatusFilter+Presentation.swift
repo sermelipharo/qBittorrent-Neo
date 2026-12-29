@@ -54,18 +54,6 @@ extension StatusFilter: Identifiable {
         }
     }
 
-    var tint: Color {
-        switch self {
-        case .downloading, .running, .checking, .moving: TorrentState.downloading.color
-        case .seeding, .stalledUploading: TorrentState.uploading.color
-        case .completed: TorrentState.stoppedUploading.color
-        case .stopped, .inactive: TorrentState.stoppedDownloading.color
-        case .errored: TorrentState.error.color
-        case .stalledDownloading, .stalled: TorrentState.stalledDownloading.color
-        case .all, .active: .accentColor
-        }
-    }
-
     /// Membership rule of `TorrentFilter::matchStatus`.
     func matches(state: TorrentState, dlSpeed: Int64, upSpeed: Int64) -> Bool {
         switch self {
