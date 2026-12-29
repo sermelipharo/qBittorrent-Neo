@@ -88,14 +88,26 @@ into.
 
 Requirements: **macOS 27 or later** on a Mac with **Apple silicon**.
 
+With [Homebrew](https://brew.sh):
+
+```sh
+brew install --cask sermelipharo/tap/qbittorrent-neo
+```
+
+The cask also removes macOS's quarantine flag, so the app opens right away, without
+the Gatekeeper check described below.
+
+Or install it by hand:
+
 1. Download `qBittorrent-Neo-<version>-arm64.zip` from the
    [Releases](https://github.com/sermelipharo/qBittorrent-Neo/releases) page.
 2. Double-click the zip to unpack it, then drag **qBittorrent Neo** to your
    Applications folder.
 3. Open it.
 
-**The first time you open it.** The app is not notarized by Apple, so macOS says it
-cannot check it for malicious software and does not open it. To allow it once:
+**The first time you open a copy installed by hand.** The app is not notarized by
+Apple, so macOS says it cannot check it for malicious software and does not open it.
+To allow it once:
 
 1. Try to open qBittorrent Neo, then close the warning.
 2. Open **System Settings → Privacy & Security**, scroll down to the message about
